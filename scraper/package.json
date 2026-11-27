@@ -1,0 +1,17 @@
+{
+  "name": "wsr-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Scrape Weiß Schwarz Rose card data from ws-rose.com",
+  "scripts": {
+    "scrape": "node src/index.js --all",
+    "scrape:r11": "node src/index.js --expansion R11"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  }
+}

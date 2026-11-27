@@ -1,0 +1,284 @@
+{
+  "updatedAt": "2026-11-27T05:53:55.806Z",
+  "expansions": [
+    {
+      "code": "R08",
+      "name": "ブースターパック AQUAPLUS",
+      "category": "booster",
+      "count": 217,
+      "scrapedAt": "2026-11-27T05:06:14.669Z"
+    },
+    {
+      "code": "R09",
+      "name": "ブースターパック アリスソフト",
+      "category": "booster",
+      "count": 216,
+      "scrapedAt": "2026-11-27T05:08:51.830Z"
+    },
+    {
+      "code": "R04",
+      "name": "ブースターパック 異種族レビュアーズ",
+      "category": "booster",
+      "count": 213,
+      "scrapedAt": "2026-11-27T05:11:44.821Z"
+    },
+    {
+      "code": "R05",
+      "name": "ブースターパック sprite",
+      "category": "booster",
+      "count": 214,
+      "scrapedAt": "2026-11-27T05:14:26.186Z"
+    },
+    {
+      "code": "R10",
+      "name": "ブースターパック Navel",
+      "category": "booster",
+      "count": 220,
+      "scrapedAt": "2026-11-27T05:21:02.469Z"
+    },
+    {
+      "code": "R03",
+      "name": "ブースターパック HARUKAZE",
+      "category": "booster",
+      "count": 216,
+      "scrapedAt": "2026-11-27T05:23:41.544Z"
+    },
+    {
+      "code": "R13",
+      "name": "ブースターパック オーガスト",
+      "category": "booster",
+      "count": 220,
+      "scrapedAt": "2026-11-27T05:26:38.535Z"
+    },
+    {
+      "code": "R12",
+      "name": "ブースターパック ぬきたし THE ANIMATION",
+      "category": "booster",
+      "count": 209,
+      "scrapedAt": "2026-11-27T05:29:13.857Z"
+    },
+    {
+      "code": "R11",
+      "name": "ブースターパック Purple software",
+      "category": "booster",
+      "count": 215,
+      "scrapedAt": null
+    },
+    {
+      "code": "R06",
+      "name": "ブースタパック 枕",
+      "category": "booster",
+      "count": 217,
+      "scrapedAt": "2026-11-27T05:35:33.907Z"
+    },
+    {
+      "code": "R02",
+      "name": "ブースターパック 魔法少女にあこがれて",
+      "category": "booster",
+      "count": 215,
+      "scrapedAt": "2026-11-27T05:38:14.871Z"
+    },
+    {
+      "code": "R01",
+      "name": "ブースターパック ゆずソフト",
+      "category": "booster",
+      "count": 215,
+      "scrapedAt": "2026-11-27T05:40:58.365Z"
+    },
+    {
+      "code": "R07",
+      "name": "ブースターパック Lose＆Whisp",
+      "category": "booster",
+      "count": 217,
+      "scrapedAt": "2026-11-27T05:43:41.204Z"
+    },
+    {
+      "code": "R02-T",
+      "name": "トライアルデッキ 魔法少女にあこがれて",
+      "category": "trial",
+      "count": 24,
+      "scrapedAt": "2026-11-27T05:44:00.805Z"
+    },
+    {
+      "code": "R01-T",
+      "name": "トライアルデッキ ゆずソフト",
+      "category": "trial",
+      "count": 26,
+      "scrapedAt": "2026-11-27T05:44:21.868Z"
+    },
+    {
+      "code": "PR",
+      "name": "PRカード",
+      "category": "pr",
+      "count": 254,
+      "scrapedAt": "2026-11-27T05:47:36.603Z"
+    }
+  ],
+  "works": [
+    {
+      "workNo": "OS00",
+      "neoStandard": null,
+      "count": 2,
+      "pictures": 2,
+      "expansions": [
+        "PR"
+      ],
+      "file": "cards/OS00.json"
+    },
+    {
+      "workNo": "OS01",
+      "neoStandard": "ゆずソフト",
+      "count": 116,
+      "pictures": 293,
+      "expansions": [
+        "R01",
+        "R01-T",
+        "PR"
+      ],
+      "file": "cards/OS01.json"
+    },
+    {
+      "workNo": "OS02",
+      "neoStandard": "魔法少女にあこがれて",
+      "count": 113,
+      "pictures": 277,
+      "expansions": [
+        "R02",
+        "R02-T",
+        "PR"
+      ],
+      "file": "cards/OS02.json"
+    },
+    {
+      "workNo": "OS03",
+      "neoStandard": "HARUKAZE",
+      "count": 105,
+      "pictures": 254,
+      "expansions": [
+        "R03",
+        "PR"
+      ],
+      "file": "cards/OS03.json"
+    },
+    {
+      "workNo": "OS04",
+      "neoStandard": "異種族レビュアーズ",
+      "count": 103,
+      "pictures": 221,
+      "expansions": [
+        "R04",
+        "PR"
+      ],
+      "file": "cards/OS04.json"
+    },
+    {
+      "workNo": "OS05",
+      "neoStandard": "sprite",
+      "count": 105,
+      "pictures": 231,
+      "expansions": [
+        "R05",
+        "PR"
+      ],
+      "file": "cards/OS05.json"
+    },
+    {
+      "workNo": "OS06",
+      "neoStandard": "枕",
+      "count": 103,
+      "pictures": 228,
+      "expansions": [
+        "R06",
+        "PR"
+      ],
+      "file": "cards/OS06.json"
+    },
+    {
+      "workNo": "OS07",
+      "neoStandard": "Lose＆Whisp",
+      "count": 104,
+      "pictures": 230,
+      "expansions": [
+        "R07",
+        "PR"
+      ],
+      "file": "cards/OS07.json"
+    },
+    {
+      "workNo": "OS08",
+      "neoStandard": "AQUAPLUS",
+      "count": 106,
+      "pictures": 233,
+      "expansions": [
+        "R08",
+        "PR"
+      ],
+      "file": "cards/OS08.json"
+    },
+    {
+      "workNo": "OS09",
+      "neoStandard": "アリスソフト",
+      "count": 105,
+      "pictures": 230,
+      "expansions": [
+        "R09",
+        "PR"
+      ],
+      "file": "cards/OS09.json"
+    },
+    {
+      "workNo": "OS10",
+      "neoStandard": "Navel",
+      "count": 106,
+      "pictures": 237,
+      "expansions": [
+        "R10",
+        "PR"
+      ],
+      "file": "cards/OS10.json"
+    },
+    {
+      "workNo": "OS11",
+      "neoStandard": "Purple software",
+      "count": 107,
+      "pictures": 227,
+      "expansions": [
+        "R11",
+        "PR"
+      ],
+      "file": "cards/OS11.json"
+    },
+    {
+      "workNo": "OS12",
+      "neoStandard": "ぬきたし THE ANIMATION",
+      "count": 103,
+      "pictures": 215,
+      "expansions": [
+        "R12",
+        "PR"
+      ],
+      "file": "cards/OS12.json"
+    },
+    {
+      "workNo": "OS13",
+      "neoStandard": "オーガスト",
+      "count": 104,
+      "pictures": 229,
+      "expansions": [
+        "R13",
+        "PR"
+      ],
+      "file": "cards/OS13.json"
+    },
+    {
+      "workNo": "WSR",
+      "neoStandard": null,
+      "count": 1,
+      "pictures": 1,
+      "expansions": [
+        "PR"
+      ],
+      "file": "cards/WSR.json"
+    }
+  ]
+}
