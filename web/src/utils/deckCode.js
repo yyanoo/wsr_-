@@ -13,9 +13,22 @@ const fromB64Url = (code) => {
   return new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0)));
 };
 
-/** @param {{ name: string, entries: Record<string, number> }} deck */
+/** Split a card's total into its base version and selected alternate versions. */
+export function artEntries(cardNo, count, selection) {
+  if (typeof selection === 'string') return [{ cardNo: selection, count }];
+  const alternatives = Object.entries(selection ?? {}).map(([no, n]) => ({ cardNo: no, count: n }));
+  const baseCount = count - alternatives.reduce((sum, item) => sum + item.count, 0);
+  return [
+    ...(baseCount > 0 ? [{ cardNo, count: baseCount }] : []),
+    ...alternatives.filter((item) => item.count > 0),
+  ];
+}
+
+/** @param {{ name: string, entries: Record<string, number>, arts?: Record<string, string|Record<string, number>> }} deck */
 export function encodeDeck(deck) {
-  const body = Object.entries(deck.entries).map(([no, n]) => `${no}*${n}`).join(',');
+  const body = Object.entries(deck.entries)
+    .flatMap(([no, n]) => artEntries(no, n, deck.arts?.[no]))
+    .map(({ cardNo, count }) => `${cardNo}*${count}`).join(',');
   return toB64Url(`${deck.name ?? ''}|${body}`);
 }
 
@@ -46,7 +59,9 @@ export function deckToText(name, items) {
     const group = items.filter((i) => i.card.type === type);
     if (!group.length) continue;
     lines.push('', `## ${label}（${group.reduce((n, i) => n + i.count, 0)}）`);
-    for (const { card, count } of group) lines.push(`${count}x ${card.cardNo} ${card.name}`);
+    for (const { card, versions } of group) {
+      for (const { cardNo, count } of versions) lines.push(`${count}x ${cardNo} ${card.name}`);
+    }
   }
   return lines.join('\n');
 }

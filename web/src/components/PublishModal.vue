@@ -122,7 +122,7 @@ async function copyId() {
               </div>
 
               <div class="small text-body-secondary">
-                共 {{ deck.items.length }} 種 {{ deck.total }} 張；有指定卡圖的卡會以該版本卡號送出。
+                共 {{ deck.items.length }} 種 {{ deck.total }} 張；各版本會依選擇的數量與卡號送出。
               </div>
               <div v-if="error" class="alert alert-danger small py-2 mt-3 mb-0">
                 <i class="bi bi-x-circle"></i> {{ error }}

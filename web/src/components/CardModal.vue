@@ -25,7 +25,7 @@ onMounted(() => {
 
 watch(card, (c) => {
   if (!c) return;
-  const chosen = deck.arts[c.cardNo];
+  const chosen = deck.items.find((item) => item.card.cardNo === c.cardNo)?.versions[0]?.cardNo;
   picIndex.value = Math.max(0, c.pictures.findIndex((p) => p.cardNo === chosen));
   modal?.show();
 });
@@ -36,7 +36,7 @@ function add() {
 }
 function useArt() {
   deck.setArt(card.value.cardNo, pic.value.cardNo);
-  ui.toast(`牌組使用 ${pic.value.rarity} 版本卡圖`);
+  ui.toast(`牌組中的此卡全部使用 ${pic.value.rarity} 版本`);
 }
 
 const rows = computed(() => {
@@ -79,7 +79,7 @@ const rows = computed(() => {
                   class="btn btn-sm" :class="i === picIndex ? 'btn-dark' : 'btn-outline-secondary'"
                   :title="p.cardNo" @click="picIndex = i"
                 >
-                  {{ p.rarity }}<span v-if="deck.arts[card.cardNo] === p.cardNo"> ★</span>
+                  {{ p.rarity }}<span v-if="deck.items.find((item) => item.card.cardNo === card.cardNo)?.versions.some((v) => v.cardNo === p.cardNo)"> ★</span>
                 </button>
               </div>
               <div class="small text-body-secondary mt-1">
@@ -99,7 +99,7 @@ const rows = computed(() => {
         </div>
         <div class="modal-footer">
           <button v-if="card.pictures.length > 1 && count" class="btn btn-outline-secondary me-auto" @click="useArt">
-            <i class="bi bi-image"></i> 牌組使用此卡圖
+            <i class="bi bi-image"></i> 此卡全部使用此版本
           </button>
           <div class="btn-group">
             <button class="btn btn-outline-danger" :disabled="!count" @click="deck.remove(card.cardNo)"><i class="bi bi-dash-lg"></i></button>

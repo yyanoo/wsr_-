@@ -1,7 +1,7 @@
 import { defineStore } from 'pinia';
 import { useCardsStore, workNoOf } from './cards.js';
 import { RULES, validateDeck } from '../utils/deckRules.js';
-import { encodeDeck, decodeDeck } from '../utils/deckCode.js';
+import { artEntries, encodeDeck, decodeDeck } from '../utils/deckCode.js';
 import { publishDeck } from '../api/decklog.js';
 
 const DRAFT_KEY = 'wsr.deck.draft';
@@ -25,15 +25,16 @@ export const useDeckStore = defineStore('deck', {
   }),
 
   getters: {
-    /** [{ card, count, art }] sorted by type, level, cardNo */
+    /** [{ card, count, art, versions }] sorted by type, level, cardNo */
     items(state) {
       const map = useCardsStore().cardMap;
       return Object.entries(state.entries)
         .map(([no, count]) => {
           const card = map.get(no);
           if (!card) return null;
-          const art = card.pictures.find((p) => p.cardNo === state.arts[no]) ?? card.pictures[0];
-          return { card, count, art };
+          const versions = artEntries(no, count, state.arts[no]);
+          const art = card.pictures.find((p) => p.cardNo === versions[0]?.cardNo) ?? card.pictures[0];
+          return { card, count, art, versions };
         })
         .filter(Boolean)
         .sort((a, b) => TYPE_ORDER[a.card.type] - TYPE_ORDER[b.card.type]
@@ -66,7 +67,7 @@ export const useDeckStore = defineStore('deck', {
       return s;
     },
     code(state) {
-      return encodeDeck({ name: state.name, entries: state.entries });
+      return encodeDeck({ name: state.name, entries: state.entries, arts: state.arts });
     },
   },
 
@@ -77,28 +78,65 @@ export const useDeckStore = defineStore('deck', {
     },
 
     /** @returns {string|null} error message when the card cannot be added */
-    add(card) {
+    add(card, pictureCardNo = card.cardNo) {
+      if (!card.pictures.some((p) => p.cardNo === pictureCardNo)) throw new Error('找不到指定的卡圖版本');
       if (this.total >= RULES.deckSize) return `牌組已達 ${RULES.deckSize} 張`;
       if ((this.nameCount.get(card.name) ?? 0) >= RULES.maxSameName) return `同名卡最多 ${RULES.maxSameName} 張`;
       if (card.type === 'CX' && this.stats.types.CX >= RULES.maxClimax) return `高潮卡最多 ${RULES.maxClimax} 張`;
+      const versions = artEntries(card.cardNo, this.entries[card.cardNo] ?? 0, this.arts[card.cardNo]);
+      const version = versions.find((v) => v.cardNo === pictureCardNo);
+      if (version) version.count++;
+      else versions.push({ cardNo: pictureCardNo, count: 1 });
       this.entries[card.cardNo] = (this.entries[card.cardNo] ?? 0) + 1;
+      this.setVersions(card.cardNo, versions);
       if (!this.workNo) this.workNo = card.workNo;
       this.persist();
       return null;
     },
 
-    remove(cardNo) {
-      const n = (this.entries[cardNo] ?? 0) - 1;
+    remove(cardNo, pictureCardNo = null) {
+      const current = this.entries[cardNo] ?? 0;
+      if (!current) return;
+      const versions = artEntries(cardNo, current, this.arts[cardNo]);
+      const version = pictureCardNo
+        ? versions.find((v) => v.cardNo === pictureCardNo)
+        : versions.find((v) => v.cardNo === cardNo) ?? versions[versions.length - 1];
+      if (!version) throw new Error('牌組中沒有指定的卡圖版本');
+      version.count--;
+      const n = current - 1;
       if (n > 0) this.entries[cardNo] = n;
       else {
         delete this.entries[cardNo];
-        delete this.arts[cardNo];
       }
+      this.setVersions(cardNo, versions);
+      this.persist();
+    },
+
+    setVersions(cardNo, versions) {
+      const alternatives = Object.fromEntries(versions.filter((v) => v.cardNo !== cardNo && v.count > 0).map((v) => [v.cardNo, v.count]));
+      if (Object.keys(alternatives).length) this.arts[cardNo] = alternatives;
+      else delete this.arts[cardNo];
+    },
+
+    switchVersion(card, fromCardNo, toCardNo) {
+      if (fromCardNo === toCardNo || !card.pictures.some((p) => p.cardNo === fromCardNo)
+        || !card.pictures.some((p) => p.cardNo === toCardNo)) {
+        throw new Error('無效的卡圖版本');
+      }
+      const versions = artEntries(card.cardNo, this.entries[card.cardNo] ?? 0, this.arts[card.cardNo]);
+      const from = versions.find((v) => v.cardNo === fromCardNo && v.count > 0);
+      if (!from) throw new Error('牌組中沒有可切換的卡圖版本');
+      from.count--;
+      const to = versions.find((v) => v.cardNo === toCardNo);
+      if (to) to.count++;
+      else versions.push({ cardNo: toCardNo, count: 1 });
+      this.setVersions(card.cardNo, versions);
       this.persist();
     },
 
     setArt(cardNo, pictureCardNo) {
-      this.arts[cardNo] = pictureCardNo;
+      const count = this.entries[cardNo] ?? 0;
+      this.setVersions(cardNo, [{ cardNo: pictureCardNo, count }]);
       this.persist();
     },
 
@@ -160,9 +198,9 @@ export const useDeckStore = defineStore('deck', {
       this.persist();
     },
 
-    /** Publish to DeckLog (001.md); each entry uses the chosen art's card number. */
+    /** Publish each selected version with its own card number and quantity. */
     async publish({ title, memo, param1, param2 }) {
-      const items = this.items.map(({ art, count }) => ({ cardNo: art.cardNo, count }));
+      const items = this.items.flatMap(({ versions }) => versions);
       const name = title || this.name || '未命名牌組';
       const res = await publishDeck({ title: name, memo, param1, param2, items });
       this.published = { deckId: res.deck_id, id: res.id, title: name, code: this.code, at: new Date().toISOString() };
@@ -186,7 +224,10 @@ export const useDeckStore = defineStore('deck', {
         const card = cards.cardMap.get(no);
         const key = card?.cardNo ?? no;
         norm[key] = (norm[key] ?? 0) + n;
-        if (card && no !== card.cardNo) arts[key] = no;
+        if (card && no !== card.cardNo) {
+          if (!arts[key]) arts[key] = {};
+          arts[key][no] = (arts[key][no] ?? 0) + n;
+        }
       }
       const first = Object.keys(norm)[0];
       this.$patch({ id: null, name, workNo: first ? workNoOf(first) : null });

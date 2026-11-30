@@ -34,6 +34,11 @@ onMounted(async () => {
             <span v-if="deck.saved.length" class="badge text-bg-secondary">{{ deck.saved.length }}</span>
           </RouterLink>
         </li>
+        <li class="nav-item">
+          <RouterLink class="nav-link" active-class="active" to="/blank">
+            <i class="bi bi-collection"></i> 測試頁面
+          </RouterLink>
+        </li>
       </ul>
       <span v-if="cards.updatedAt" class="navbar-text small text-body-secondary d-none d-md-inline">
         資料更新：{{ cards.updatedAt.slice(0, 10) }}

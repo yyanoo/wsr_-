@@ -10,6 +10,10 @@ import DeckStats from './DeckStats.vue';
 import PublishModal from './PublishModal.vue';
 import { decklogViewUrl } from '../api/decklog.js';
 
+defineProps({
+  emptyMessage: { type: String, default: '點擊左側卡片加入牌組' },
+});
+
 const publishModal = ref(null);
 
 const cards = useCardsStore();
@@ -31,9 +35,16 @@ const groups = computed(() => {
 
 const progressClass = computed(() => (deck.total === RULES.deckSize ? 'bg-success' : deck.total > RULES.deckSize ? 'bg-danger' : 'bg-primary'));
 
-function add(card) {
-  const err = deck.add(card);
+function add(card, pictureCardNo = card.cardNo) {
+  const err = deck.add(card, pictureCardNo);
   if (err) ui.toast(err, 'warning');
+}
+const versionCount = (versions, cardNo) => versions.find((v) => v.cardNo === cardNo)?.count ?? 0;
+function increaseVersion(card, versions, pictureCardNo) {
+  const from = versions.find((v) => v.cardNo === card.cardNo && v.cardNo !== pictureCardNo)
+    ?? versions.find((v) => v.cardNo !== pictureCardNo);
+  if (!from) throw new Error('牌組中沒有可切換的卡圖版本');
+  deck.switchVersion(card, from.cardNo, pictureCardNo);
 }
 function save() {
   deck.saveDeck();
@@ -112,28 +123,53 @@ function clear() {
     <div class="card-body">
       <template v-if="tab === 'list'">
         <div v-if="!deck.total" class="text-center text-body-secondary py-4">
-          <i class="bi bi-inbox fs-2 d-block mb-2"></i>點擊左側卡片加入牌組
+          <i class="bi bi-inbox fs-2 d-block mb-2"></i>{{ emptyMessage }}
         </div>
         <div v-for="g in groups" :key="g.key" class="mb-3">
           <div class="d-flex justify-content-between small fw-bold text-body-secondary border-bottom mb-1">
             <span>{{ g.label }}</span><span>{{ g.count }}</span>
           </div>
-          <div v-for="{ card, count, art } in g.items" :key="card.cardNo" class="deck-row d-flex align-items-center gap-2 py-1">
-            <img :src="art.url" :alt="card.name" loading="lazy" role="button" class="flex-shrink-0" @click="cards.showDetail(card)" />
-            <div class="flex-grow-1 min-w-0">
-              <div class="name text-truncate" role="button" :title="card.name" @click="cards.showDetail(card)">
-                <span class="color-dot me-1" :style="{ background: COLOR_MAP[card.color]?.hex }"></span>{{ card.name }}
+          <div v-for="{ card, count, art, versions } in g.items" :key="card.cardNo" class="deck-row py-1">
+            <div class="d-flex align-items-center gap-2">
+              <img :src="art.url" :alt="card.name" loading="lazy" role="button" class="flex-shrink-0" @click="cards.showDetail(card)" />
+              <div class="flex-grow-1 min-w-0">
+                <div class="name text-truncate" role="button" :title="card.name" @click="cards.showDetail(card)">
+                  <span class="color-dot me-1" :style="{ background: COLOR_MAP[card.color]?.hex }"></span>{{ card.name }}
+                </div>
+                <div class="small text-body-secondary">
+                  {{ card.cardNo }}<template v-if="card.type === 'CH'">・{{ card.cost }}/{{ card.power }}</template>
+                  <template v-if="card.type === 'EV'">・事件</template>
+                </div>
               </div>
-              <div class="small text-body-secondary">
-                {{ card.cardNo }}<template v-if="card.type === 'CH'">・{{ card.cost }}/{{ card.power }}</template>
-                <template v-if="card.type === 'EV'">・事件</template>
+              <div class="btn-group btn-group-sm flex-shrink-0">
+                <button class="btn btn-outline-secondary" aria-label="減少" @click="deck.remove(card.cardNo)"><i class="bi bi-dash"></i></button>
+                <span class="btn btn-outline-secondary disabled fw-bold qty">{{ count }}</span>
+                <button class="btn btn-outline-secondary" aria-label="增加" @click="add(card)"><i class="bi bi-plus"></i></button>
               </div>
             </div>
-            <div class="btn-group btn-group-sm flex-shrink-0">
-              <button class="btn btn-outline-secondary" aria-label="減少" @click="deck.remove(card.cardNo)"><i class="bi bi-dash"></i></button>
-              <span class="btn btn-outline-secondary disabled fw-bold qty">{{ count }}</span>
-              <button class="btn btn-outline-secondary" aria-label="增加" @click="add(card)"><i class="bi bi-plus"></i></button>
-            </div>
+            <details v-if="card.pictures.length > 1" class="ms-5 mt-1 small">
+              <summary class="text-body-secondary" role="button">稀有度／卡圖版本</summary>
+              <div class="text-body-secondary mt-1">切換版本不改變總張數；「＋」優先轉換基本版本，其次轉換其他版本；「－」切回基本版本。</div>
+              <div v-for="picture in card.pictures" :key="picture.cardNo" class="d-flex align-items-center gap-2 py-1">
+                <div class="flex-grow-1 min-w-0">
+                  <strong>{{ picture.rarity }}</strong>
+                  <span class="text-body-secondary ms-1">{{ picture.cardNo }}</span>
+                </div>
+                <div class="btn-group btn-group-sm flex-shrink-0">
+                  <button
+                    class="btn btn-outline-secondary" :aria-label="`減少 ${picture.rarity} ${picture.cardNo}`"
+                    :disabled="picture.cardNo === card.cardNo || !versionCount(versions, picture.cardNo)"
+                    @click="deck.switchVersion(card, picture.cardNo, card.cardNo)"
+                  ><i class="bi bi-dash"></i></button>
+                  <span class="btn btn-outline-secondary disabled fw-bold qty">{{ versionCount(versions, picture.cardNo) }}</span>
+                  <button
+                    class="btn btn-outline-secondary" :aria-label="`增加 ${picture.rarity} ${picture.cardNo}`"
+                    :disabled="versionCount(versions, picture.cardNo) === count"
+                    @click="increaseVersion(card, versions, picture.cardNo)"
+                  ><i class="bi bi-plus"></i></button>
+                </div>
+              </div>
+            </details>
           </div>
         </div>
         <div v-if="deck.missing.length" class="alert alert-warning small py-2">
