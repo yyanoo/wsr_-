@@ -33,7 +33,6 @@ npm run dev
 
 - [前端開發與 DeckLog 設定](web/README.md)
 - [卡牌爬蟲與資料更新](scraper/README.md)
-- [DeckLog 發佈 API 文件](001.md)
 - [Git Commit 規則](COMMIT_CONVENTION.md)
 
 牌組規則目前為暫定值，請對照官方規則書。DeckLog 發佈需要代理；靜態部署時須另外設定，詳見前端說明。
