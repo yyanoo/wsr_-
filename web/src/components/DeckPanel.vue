@@ -87,7 +87,7 @@ function clear() {
             <li><button class="dropdown-item" :disabled="!deck.total" @click="copyLink"><i class="bi bi-link-45deg"></i> 複製分享連結</button></li>
             <li><button class="dropdown-item" :disabled="!deck.total" @click="copyText"><i class="bi bi-card-text"></i> 複製文字清單</button></li>
             <li><hr class="dropdown-divider" /></li>
-            <li><button class="dropdown-item" @click="deck.newDeck(cards.currentWork)"><i class="bi bi-file-earmark-plus"></i> 新牌組</button></li>
+            <li><button class="dropdown-item" @click="deck.newDeck()"><i class="bi bi-file-earmark-plus"></i> 新牌組</button></li>
             <li><button class="dropdown-item text-danger" :disabled="!deck.total" @click="clear"><i class="bi bi-trash"></i> 清空</button></li>
           </ul>
         </div>

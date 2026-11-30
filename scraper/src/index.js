@@ -16,6 +16,7 @@ import { fetchCardNos } from './list.js';
 import { fetchCard } from './detail.js';
 import { mapLimit } from './http.js';
 import { mergeCards, isRaw } from './merge.js';
+import { writeDecklogTitles } from './decklog.js';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 
@@ -138,6 +139,16 @@ async function main() {
 
   await writeIndex();
   if (failures.length) console.warn(`\n${failures.length} card(s) failed — see failures.json`);
+
+  // DeckLog title ids (deck_param2) -> decklog.json; failure here must not lose the card data
+  try {
+    const r = await writeDecklogTitles(args.out, await buildWorks(cardsDir));
+    console.log(`\nDeckLog titles: ${r.count} (matched ${r.matched}) -> ${path.basename(r.file)}`);
+    if (r.unmatchedTitles.length) console.warn(`  DeckLog titles without a work: ${r.unmatchedTitles.join(', ')}`);
+    if (r.unmatchedWorks.length) console.warn(`  works without a DeckLog title: ${r.unmatchedWorks.join(', ')}`);
+  } catch (err) {
+    console.warn(`\nDeckLog titles not updated: ${err.message ?? err}`);
+  }
   console.log('\nDone.');
 }
 

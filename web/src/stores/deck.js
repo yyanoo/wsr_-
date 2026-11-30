@@ -18,11 +18,14 @@ const emptyDeck = () => ({ id: null, name: '', workNo: null, entries: {}, arts: 
 const TYPE_ORDER = { CH: 0, EV: 1, CX: 2 };
 
 export const useDeckStore = defineStore('deck', {
-  state: () => ({
-    ...emptyDeck(),
-    ...load(DRAFT_KEY, {}),
-    saved: load(SAVED_KEY, []), // [{ id, name, workNo, entries, arts, updatedAt }]
-  }),
+  state: () => {
+    const draft = { ...emptyDeck(), ...load(DRAFT_KEY, {}) };
+    if (!Object.values(draft.entries).some((count) => count > 0)) draft.workNo = null;
+    return {
+      ...draft,
+      saved: load(SAVED_KEY, []), // [{ id, name, workNo, entries, arts, updatedAt }]
+    };
+  },
 
   getters: {
     /** [{ card, count, art, versions }] sorted by type, level, cardNo */
@@ -83,13 +86,14 @@ export const useDeckStore = defineStore('deck', {
       if (this.total >= RULES.deckSize) return `牌組已達 ${RULES.deckSize} 張`;
       if ((this.nameCount.get(card.name) ?? 0) >= RULES.maxSameName) return `同名卡最多 ${RULES.maxSameName} 張`;
       if (card.type === 'CX' && this.stats.types.CX >= RULES.maxClimax) return `高潮卡最多 ${RULES.maxClimax} 張`;
+      const wasEmpty = this.total === 0;
       const versions = artEntries(card.cardNo, this.entries[card.cardNo] ?? 0, this.arts[card.cardNo]);
       const version = versions.find((v) => v.cardNo === pictureCardNo);
       if (version) version.count++;
       else versions.push({ cardNo: pictureCardNo, count: 1 });
       this.entries[card.cardNo] = (this.entries[card.cardNo] ?? 0) + 1;
       this.setVersions(card.cardNo, versions);
-      if (!this.workNo) this.workNo = card.workNo;
+      if (wasEmpty || !this.workNo) this.workNo = card.workNo;
       this.persist();
       return null;
     },
@@ -109,6 +113,7 @@ export const useDeckStore = defineStore('deck', {
         delete this.entries[cardNo];
       }
       this.setVersions(cardNo, versions);
+      if (this.total === 0) this.workNo = null;
       this.persist();
     },
 
@@ -146,14 +151,14 @@ export const useDeckStore = defineStore('deck', {
     },
 
     clear() {
-      this.$patch({ ...emptyDeck(), workNo: this.workNo });
+      this.$patch(emptyDeck());
       this.entries = {};
       this.arts = {};
       this.persist();
     },
 
-    newDeck(workNo = null) {
-      this.$patch({ ...emptyDeck(), workNo });
+    newDeck() {
+      this.$patch(emptyDeck());
       this.entries = {};
       this.arts = {};
       this.persist();
@@ -184,7 +189,8 @@ export const useDeckStore = defineStore('deck', {
       const d = this.saved.find((x) => x.id === id);
       if (!d) return;
       await useCardsStore().ensureCards(Object.keys(d.entries));
-      this.$patch({ id: d.id, name: d.name, workNo: d.workNo });
+      const hasCards = Object.values(d.entries).some((count) => count > 0);
+      this.$patch({ id: d.id, name: d.name, workNo: hasCards ? d.workNo : null });
       this.entries = { ...d.entries };
       this.arts = { ...(d.arts ?? {}) };
       this.published = d.published ?? null;

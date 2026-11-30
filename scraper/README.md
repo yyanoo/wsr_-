@@ -69,3 +69,19 @@ web/public/data/
 | `text` / `flavor` | 能力文字（換行保留）/ 風味文字 |
 | `releaseDate` | 使用可能日 `YYYY-MM-DD` |
 | `image` / `url` | 原站卡圖 / 詳細頁 |
+
+## DeckLog 作品編號
+
+`npm run scrape` 跑完卡片後，也會抓 DeckLog 的作品清單（`https://decklog-en.bushiroad.com/system/app-ja/api/suggest/110`，回傳 `{"title_26": "HARUKAZE", ...}`），寫成 `web/public/data/decklog.json`：
+
+```json
+{
+  "updatedAt": "...",
+  "titles": [{ "id": 26, "key": "title_26", "name": "HARUKAZE", "workNo": "OS03" }],
+  "byWork": { "OS03": 26 }
+}
+```
+
+- `id` 就是發佈牌組時要送的 `deck_param2`。
+- `workNo` 是用作品名稱對應到 `neoStandard` 得到的（先做 NFKC 正規化）。對不上的作品會在 console 列出警告。
+- 這一步失敗不會影響卡片資料。只想更新這份清單時，執行 `npm run decklog`。

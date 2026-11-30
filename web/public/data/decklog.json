@@ -1,0 +1,100 @@
+{
+  "updatedAt": "2026-11-30T05:46:16.399Z",
+  "source": "https://decklog-en.bushiroad.com/system/app-ja/api/suggest/110",
+  "game": 110,
+  "titles": [
+    {
+      "id": 1,
+      "key": "title_1",
+      "name": "ゆずソフト",
+      "workNo": "OS01"
+    },
+    {
+      "id": 12,
+      "key": "title_12",
+      "name": "魔法少女にあこがれて",
+      "workNo": "OS02"
+    },
+    {
+      "id": 26,
+      "key": "title_26",
+      "name": "HARUKAZE",
+      "workNo": "OS03"
+    },
+    {
+      "id": 28,
+      "key": "title_28",
+      "name": "sprite",
+      "workNo": "OS05"
+    },
+    {
+      "id": 29,
+      "key": "title_29",
+      "name": "異種族レビュアーズ",
+      "workNo": "OS04"
+    },
+    {
+      "id": 30,
+      "key": "title_30",
+      "name": "枕",
+      "workNo": "OS06"
+    },
+    {
+      "id": 31,
+      "key": "title_31",
+      "name": "Lose＆Whisp",
+      "workNo": "OS07"
+    },
+    {
+      "id": 32,
+      "key": "title_32",
+      "name": "AQUAPLUS",
+      "workNo": "OS08"
+    },
+    {
+      "id": 33,
+      "key": "title_33",
+      "name": "アリスソフト",
+      "workNo": "OS09"
+    },
+    {
+      "id": 34,
+      "key": "title_34",
+      "name": "Navel",
+      "workNo": "OS10"
+    },
+    {
+      "id": 35,
+      "key": "title_35",
+      "name": "Purple software",
+      "workNo": "OS11"
+    },
+    {
+      "id": 36,
+      "key": "title_36",
+      "name": "ぬきたし THE ANIMATION",
+      "workNo": "OS12"
+    },
+    {
+      "id": 37,
+      "key": "title_37",
+      "name": "オーガスト",
+      "workNo": "OS13"
+    }
+  ],
+  "byWork": {
+    "OS01": 1,
+    "OS02": 12,
+    "OS03": 26,
+    "OS05": 28,
+    "OS04": 29,
+    "OS06": 30,
+    "OS07": 31,
+    "OS08": 32,
+    "OS09": 33,
+    "OS10": 34,
+    "OS11": 35,
+    "OS12": 36,
+    "OS13": 37
+  }
+}

@@ -34,7 +34,9 @@ function add() {
   const err = deck.add(card.value);
   if (err) ui.toast(err, 'warning');
 }
-function useArt() {
+function chooseArt(index) {
+  picIndex.value = index;
+  if (!count.value) return;
   deck.setArt(card.value.cardNo, pic.value.cardNo);
   ui.toast(`牌組中的此卡全部使用 ${pic.value.rarity} 版本`);
 }
@@ -77,7 +79,7 @@ const rows = computed(() => {
                 <button
                   v-for="(p, i) in card.pictures" :key="p.cardNo"
                   class="btn btn-sm" :class="i === picIndex ? 'btn-dark' : 'btn-outline-secondary'"
-                  :title="p.cardNo" @click="picIndex = i"
+                  :title="p.cardNo" @click="chooseArt(i)"
                 >
                   {{ p.rarity }}<span v-if="deck.items.find((item) => item.card.cardNo === card.cardNo)?.versions.some((v) => v.cardNo === p.cardNo)"> ★</span>
                 </button>
@@ -98,9 +100,6 @@ const rows = computed(() => {
           </div>
         </div>
         <div class="modal-footer">
-          <button v-if="card.pictures.length > 1 && count" class="btn btn-outline-secondary me-auto" @click="useArt">
-            <i class="bi bi-image"></i> 此卡全部使用此版本
-          </button>
           <div class="btn-group">
             <button class="btn btn-outline-danger" :disabled="!count" @click="deck.remove(card.cardNo)"><i class="bi bi-dash-lg"></i></button>
             <span class="btn btn-outline-secondary disabled" style="min-width: 5rem">牌組 {{ count }}</span>

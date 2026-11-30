@@ -51,7 +51,7 @@ const total = (d) => d.total ?? Object.values(d.entries).reduce((n, c) => n + c,
     <div class="col-lg-8">
       <div class="d-flex align-items-center mb-3">
         <h4 class="mb-0">我的牌組</h4>
-        <button class="btn btn-primary btn-sm ms-auto" @click="deck.newDeck(cards.currentWork); router.push('/')">
+        <button class="btn btn-primary btn-sm ms-auto" @click="deck.newDeck(); router.push('/')">
           <i class="bi bi-plus-lg"></i> 新牌組
         </button>
       </div>
@@ -67,7 +67,7 @@ const total = (d) => d.total ?? Object.values(d.entries).reduce((n, c) => n + c,
             <div class="card-body">
               <h5 class="card-title text-truncate mb-1">{{ d.name }}</h5>
               <div class="small text-body-secondary mb-2">
-                {{ d.workNo ? cards.workLabel(d.workNo) : '—' }}・更新 {{ d.updatedAt.slice(0, 10) }}
+                {{ total(d) && d.workNo ? cards.workLabel(d.workNo) : '—' }}・更新 {{ d.updatedAt.slice(0, 10) }}
               </div>
               <span class="badge" :class="total(d) === RULES.deckSize ? 'text-bg-success' : 'text-bg-secondary'">
                 {{ total(d) }} / {{ RULES.deckSize }} 張

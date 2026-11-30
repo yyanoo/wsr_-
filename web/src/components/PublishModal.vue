@@ -5,6 +5,7 @@ import { useCardsStore } from '../stores/cards.js';
 import { useDeckStore } from '../stores/deck.js';
 import { useUiStore } from '../stores/ui.js';
 import { decklogViewUrl } from '../api/decklog.js';
+import { getDecklogTitles } from '../api/cards.js';
 
 const cards = useCardsStore();
 const deck = useDeckStore();
@@ -22,13 +23,45 @@ const busy = ref(false);
 const error = ref('');
 const result = ref(null);
 
+const PARAM1_OPTIONS = [
+  { value: 'N', label: 'Neo Standard' },
+  { value: 'T', label: 'Title' },
+  { value: 'O', label: 'Other' },
+];
+
 const outdated = computed(() => deck.published && deck.published.code !== deck.code);
+
+// DeckLog title list (decklog.json from the scraper): deck_param2 = title id
+const decklog = ref({ titles: [], byWork: {} });
+const autoParam2 = computed(() => {
+  // 只在 param1 為 N 或 T 時自動帶入；O (Other) 時不自動帶入
+  if (form.param1 === 'O') return null;
+  return decklog.value.byWork?.[deck.workNo];
+});
+const param2Known = computed(() => decklog.value.titles.some((t) => String(t.id) === String(form.param2)));
+
+// 當 param1 改變時，自動更新 param2
+const updateParam2ForType = () => {
+  const workId = decklog.value.byWork?.[deck.workNo];
+  if (form.param1 !== 'O' && workId) {
+    form.param2 = String(workId);
+  }
+};
 
 onMounted(() => { modal = new Modal(el.value); });
 
-function show() {
+async function show() {
+  try {
+    decklog.value = await getDecklogTitles();
+  } catch {
+    /* decklog.json missing: fall back to manual input */
+  }
   const p = loadParams()[deck.workNo] ?? {};
-  Object.assign(form, { title: deck.name, memo: '', param1: p.param1 ?? 'N', param2: p.param2 ?? '' });
+  // 根據 workNo 從 byWork 映射中查找對應的 ID
+  const workId = decklog.value.byWork?.[deck.workNo];
+  // 若 param1 是 N 或 T，使用對應的作品 ID；若是 O 則使用記憶的值
+  const param2 = form.param1 !== 'O' ? (workId ?? '') : (p.param2 ?? '');
+  Object.assign(form, { title: deck.name, memo: '', param1: p.param1 ?? 'N', param2: String(param2) });
   error.value = '';
   result.value = deck.published && !outdated.value ? deck.published : null;
   modal.show();
@@ -108,17 +141,37 @@ async function copyId() {
                 <textarea id="plMemo" v-model="form.memo" class="form-control" rows="2"></textarea>
               </div>
               <div class="row g-2 mb-2">
-                <div class="col">
+                <div class="col-5">
                   <label class="form-label" for="plP1">deck_param1</label>
-                  <input id="plP1" v-model="form.param1" class="form-control" placeholder="N" />
+                  <select id="plP1" v-model="form.param1" class="form-select" @change="updateParam2ForType">
+                    <option v-for="opt in PARAM1_OPTIONS" :key="opt.value" :value="opt.value">
+                      {{ opt.value }} - {{ opt.label }}
+                    </option>
+                  </select>
                 </div>
-                <div class="col">
+                <div class="col-7">
                   <label class="form-label" for="plP2">deck_param2</label>
-                  <input id="plP2" v-model="form.param2" class="form-control" placeholder="例：26" />
+                  <!-- N 或 T 時禁用不可編輯；O 時可自由輸入 -->
+                  <input id="plP2" v-model="form.param2" class="form-control" :disabled="form.param1 !== 'O'" :placeholder="form.param1 === 'O' ? '自訂內容' : '自動帶入'" />
                 </div>
               </div>
               <div class="form-text mb-3">
-                依 001.md：param1「N」為標準，param2 為版本／作品代碼。會依作品（{{ cards.workLabel(deck.workNo) }}）記住上次輸入的值。
+                <div><strong>deck_param1</strong>：N = Neo Standard、T = Title、O = Other</div>
+                <template v-if="form.param1 === 'O'">
+                  <div class="text-info">ℹ 已切換至自訂模式，param2 可自由輸入</div>
+                </template>
+                <template v-else>
+                  <div><strong>deck_param2</strong>：DeckLog 作品編號</div>
+                  <template v-if="autoParam2">
+                    <div class="text-success">✓ 自動識別為 {{ autoParam2 }}（{{ cards.workLabel(deck.workNo) }}）</div>
+                  </template>
+                  <template v-else>
+                    <div class="text-warning">⚠ 找不到 {{ cards.workLabel(deck.workNo) }} 對應編號，請手動選擇</div>
+                  </template>
+                </template>
+              </div>
+              <div v-if="autoParam2 && String(autoParam2) !== String(form.param2)" class="alert alert-warning small py-2">
+                <i class="bi bi-exclamation-triangle"></i> 選擇的作品與牌組作品（{{ deck.workNo }} → {{ autoParam2 }}）不同。
               </div>
 
               <div class="small text-body-secondary">

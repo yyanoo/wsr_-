@@ -9,6 +9,7 @@ let useDeckStore;
 const storage = new Map();
 const card = {
   cardNo: 'OS01/R01-001',
+  workNo: 'OS01',
   name: 'Card',
   type: 'CH',
   level: 0,
@@ -79,4 +80,61 @@ test('switching rejects absent or invalid versions without changing the deck', (
   assert.throws(() => deck.switchVersion(card, card.cardNo, 'unknown'));
   assert.equal(deck.total, 1);
   assert.deepEqual(deck.items[0].versions, [{ cardNo: card.cardNo, count: 1 }]);
+});
+
+test('the first card sets the work and emptying the deck clears it', () => {
+  storage.clear();
+  const pinia = createPinia();
+  const cards = useCardsStore(pinia);
+  const other = { ...card, cardNo: 'OS02/R02-001', workNo: 'OS02', name: 'Other', pictures: [{ cardNo: 'OS02/R02-001' }] };
+  cards.cardsByWork = { OS01: [card], OS02: [other] };
+  cards.currentWork = 'OS01';
+  const deck = useDeckStore(pinia);
+
+  deck.newDeck();
+  assert.equal(deck.workNo, null);
+  assert.equal(deck.add(other), null);
+  assert.equal(deck.workNo, 'OS02');
+  assert.equal(JSON.parse(storage.get('wsr.deck.draft')).workNo, 'OS02');
+  assert.equal(deck.add(card), null);
+  assert.equal(deck.workNo, 'OS02');
+
+  deck.remove(other.cardNo);
+  assert.equal(deck.workNo, 'OS02');
+  deck.remove(card.cardNo);
+  assert.equal(deck.workNo, null);
+  assert.equal(JSON.parse(storage.get('wsr.deck.draft')).workNo, null);
+  assert.equal(cards.currentWork, 'OS01');
+
+  assert.equal(deck.add(card), null);
+  assert.equal(deck.workNo, 'OS01');
+  deck.clear();
+  assert.equal(deck.workNo, null);
+  assert.equal(cards.currentWork, 'OS01');
+  assert.equal(deck.add(other), null);
+  assert.equal(deck.workNo, 'OS02');
+  deck.newDeck();
+  assert.equal(deck.workNo, null);
+  assert.equal(cards.currentWork, 'OS01');
+});
+
+test('old empty drafts and saved decks do not retain a work', async () => {
+  storage.clear();
+  storage.set('wsr.deck.draft', JSON.stringify({ workNo: 'OS01', entries: {} }));
+  storage.set('wsr.deck.saved', JSON.stringify([
+    { id: 'empty', name: 'Empty', workNo: 'OS01', entries: {}, arts: {} },
+  ]));
+  const pinia = createPinia();
+  const deck = useDeckStore(pinia);
+  assert.equal(deck.workNo, null);
+  await deck.openDeck('empty');
+  assert.equal(deck.workNo, null);
+  assert.equal(JSON.parse(storage.get('wsr.deck.draft')).workNo, null);
+  assert.equal(deck.add({
+    ...card,
+    cardNo: 'OS02/R02-001',
+    workNo: 'OS02',
+    pictures: [{ cardNo: 'OS02/R02-001' }],
+  }), null);
+  assert.equal(deck.workNo, 'OS02');
 });

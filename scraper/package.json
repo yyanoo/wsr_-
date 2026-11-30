@@ -6,7 +6,8 @@
   "description": "Scrape Weiß Schwarz Rose card data from ws-rose.com",
   "scripts": {
     "scrape": "node src/index.js --all",
-    "scrape:r11": "node src/index.js --expansion R11"
+    "scrape:r11": "node src/index.js --expansion R11",
+    "decklog": "node src/decklog.js"
   },
   "engines": {
     "node": ">=20"
