@@ -9,6 +9,8 @@ const cards = useCardsStore();
 const deck = useDeckStore();
 const ui = useUiStore();
 
+ui.initializeTheme();
+
 onMounted(async () => {
   await cards.loadIndex();
   // restore draft deck cards
@@ -24,25 +26,33 @@ onMounted(async () => {
       </RouterLink>
       <ul class="navbar-nav me-auto">
         <li class="nav-item">
-          <RouterLink class="nav-link" active-class="active" to="/" exact>
-            <i class="bi bi-grid-3x3-gap"></i> 組牌
+          <RouterLink class="nav-link" active-class="active" to="/" aria-label="組牌" exact>
+            <i class="bi bi-grid-3x3-gap"></i> <span class="d-none d-sm-inline">組牌</span>
           </RouterLink>
         </li>
         <li class="nav-item">
-          <RouterLink class="nav-link" active-class="active" to="/decks">
-            <i class="bi bi-collection"></i> 我的牌組
+          <RouterLink class="nav-link" active-class="active" to="/decks" aria-label="我的牌組">
+            <i class="bi bi-collection"></i> <span class="d-none d-sm-inline">我的牌組</span>
             <span v-if="deck.saved.length" class="badge text-bg-secondary">{{ deck.saved.length }}</span>
           </RouterLink>
         </li>
         <li class="nav-item">
-          <RouterLink class="nav-link" active-class="active" to="/blank">
-            <i class="bi bi-collection"></i> 測試頁面
+          <RouterLink class="nav-link" active-class="active" to="/blank" aria-label="測試頁面">
+            <i class="bi bi-collection"></i> <span class="d-none d-sm-inline">測試頁面</span>
           </RouterLink>
         </li>
       </ul>
       <span v-if="cards.updatedAt" class="navbar-text small text-body-secondary d-none d-md-inline">
         資料更新：{{ cards.updatedAt.slice(0, 10) }}
       </span>
+      <button
+        type="button" class="btn btn-sm btn-outline-secondary ms-2"
+        :aria-label="ui.theme === 'light' ? '切換至深色模式' : '切換至淺色模式'"
+        :title="ui.theme === 'light' ? '切換至深色模式' : '切換至淺色模式'"
+        @click="ui.toggleTheme()"
+      >
+        <i class="bi" :class="ui.theme === 'light' ? 'bi-moon-stars' : 'bi-sun'" aria-hidden="true"></i>
+      </button>
     </div>
   </nav>
 

@@ -3,6 +3,10 @@
   --wsr-card-ratio: 7 / 10;
 }
 
+[data-bs-theme="dark"] {
+  --wsr-accent: #f377a4;
+}
+
 body {
   background: var(--bs-tertiary-bg);
 }
