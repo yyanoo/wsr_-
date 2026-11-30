@@ -22,7 +22,7 @@ onMounted(async () => {
   <nav class="navbar navbar-expand bg-body border-bottom sticky-top">
     <div class="container-fluid">
       <RouterLink class="navbar-brand fw-bold" to="/">
-        <i class="bi bi-suit-spade-fill accent"></i> WSR <span class="d-none d-sm-inline">Deck Builder</span>
+        <i class="bi bi-suit-spade-fill accent"></i> WSR <span class="d-none d-sm-inline">Deck Builder 測試開發中</span>
       </RouterLink>
       <ul class="navbar-nav me-auto">
         <li class="nav-item">

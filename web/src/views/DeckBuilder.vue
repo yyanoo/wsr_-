@@ -1,5 +1,5 @@
 <script setup>
-import { onMounted, watch } from 'vue';
+import { computed, onMounted, ref, watch } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import { useCardsStore, workNoOf } from '../stores/cards.js';
 import { useDeckStore } from '../stores/deck.js';
@@ -16,6 +16,15 @@ const filters = useFiltersStore();
 const ui = useUiStore();
 const route = useRoute();
 const router = useRouter();
+const workSearch = ref('');
+const matchingWorks = computed(() => {
+  const search = workSearch.value.trim();
+  if (!search) return cards.works;
+  const prefix = `OS${search}`.toUpperCase();
+  return cards.works.filter((work) => work.workNo.toUpperCase().startsWith(prefix));
+});
+const currentWorkIsFiltered = computed(() => cards.currentWork
+  && !matchingWorks.value.some((work) => work.workNo === cards.currentWork));
 
 async function choose(workNo) {
   if (!workNo || workNo === cards.currentWork) return;
@@ -26,6 +35,14 @@ async function choose(workNo) {
     ui.toast(err.message, 'danger');
   }
 }
+
+watch(workSearch, (value) => {
+  const search = value.trim();
+  if (!search) return;
+  const workNo = `OS${search}`.toUpperCase();
+  const work = cards.works.find((item) => item.workNo.toUpperCase() === workNo);
+  if (work) choose(work.workNo);
+});
 
 onMounted(async () => {
   await router.isReady(); // route.query is empty until the first navigation resolves
@@ -59,14 +76,27 @@ watch(() => deck.workNo, (w) => { if (w && w !== cards.currentWork) choose(w); }
   <div>
     <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
       <label for="work" class="fw-bold text-nowrap"><i class="bi bi-bookmark-star"></i> 作品</label>
+      <div class="input-group work-search">
+        <span class="input-group-text" aria-hidden="true">OS</span>
+        <input
+          v-model.trim="workSearch" type="search" inputmode="numeric" class="form-control"
+          placeholder="01" aria-label="搜尋作品編號" aria-describedby="workSearchStatus" :disabled="!cards.works.length"
+        />
+      </div>
       <select
-        id="work" class="form-select w-auto" :value="cards.currentWork" :disabled="!cards.works.length"
+        id="work" :key="workSearch" class="form-select w-auto work-select" :value="cards.currentWork" :disabled="!matchingWorks.length"
         @change="choose($event.target.value)"
       >
-        <option v-for="w in cards.works" :key="w.workNo" :value="w.workNo">
+        <option v-if="currentWorkIsFiltered" :value="cards.currentWork" disabled>
+          目前選擇：{{ cards.workLabel(cards.currentWork) }}
+        </option>
+        <option v-for="w in matchingWorks" :key="w.workNo" :value="w.workNo">
           {{ cards.workLabel(w.workNo) }}（{{ w.count }}）
         </option>
       </select>
+      <span id="workSearchStatus" class="small text-body-secondary" role="status">
+        <template v-if="cards.works.length && !matchingWorks.length">找不到符合的作品</template>
+      </span>
       <span
         v-if="deck.workNo && cards.currentWork && deck.workNo !== cards.currentWork && deck.total"
         class="small text-warning-emphasis"
@@ -83,3 +113,8 @@ watch(() => deck.workNo, (w) => { if (w && w !== cards.currentWork) choose(w); }
     牌組 {{ deck.total }}/{{ RULES.deckSize }}
   </DeckDrawer>
 </template>
+
+<style scoped>
+.work-search { width: 8rem; }
+.work-select { max-width: 100%; }
+</style>
