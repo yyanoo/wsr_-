@@ -14,6 +14,12 @@ npm run dev
 
 開啟終端機顯示的網址（預設為 `http://localhost:5173`）。正式建置使用 `npm run build`，輸出至 `web/dist/`。
 
+## 部署到 GitHub Pages
+
+在 GitHub 儲存庫的 **Settings → Pages → Build and deployment** 將來源設為 **GitHub Actions**。推送到 `main` 後會自動測試、建置並部署；也可在 Actions 頁面手動執行部署工作流程。
+
+網站網址為 `https://yyanoo.github.io/wsr_-/`。GitHub Pages 僅提供靜態檔案，DeckLog 發佈另需設定代理，詳見[前端說明](web/README.md)。
+
 ## 功能
 
 - 依作品瀏覽卡池，並依卡名、種類、顏色、等級等條件篩選。
