@@ -93,7 +93,7 @@ export const useDeckStore = defineStore('deck', {
       else versions.push({ cardNo: pictureCardNo, count: 1 });
       this.entries[card.cardNo] = (this.entries[card.cardNo] ?? 0) + 1;
       this.setVersions(card.cardNo, versions);
-      if (wasEmpty || !this.workNo) this.workNo = card.workNo;
+      if ((wasEmpty || !this.workNo) && !RULES.commonWorks.includes(card.workNo)) this.workNo = card.workNo;
       this.persist();
       return null;
     },
@@ -235,7 +235,8 @@ export const useDeckStore = defineStore('deck', {
           arts[key][no] = (arts[key][no] ?? 0) + n;
         }
       }
-      const first = Object.keys(norm)[0];
+      // the deck's work is its first non-generic card (OS00 / WSR fit any deck)
+      const first = Object.keys(norm).find((no) => !RULES.commonWorks.includes(workNoOf(no)));
       this.$patch({ id: null, name, workNo: first ? workNoOf(first) : null });
       this.entries = norm;
       this.arts = arts;

@@ -92,7 +92,8 @@ test('complete work numbers switch the pool; partial and unmatched searches do n
     state.workSearch = '';
     await nextTick();
     assert.equal(cards.currentWork, 'OS02');
-    assert.equal(state.matchingWorks.length, 3);
+    // generic works (OS00 / WSR) are loaded but not listed
+    assert.deepEqual(state.matchingWorks.map((work) => work.workNo), ['OS01', 'OS02']);
 
     state.workSearch = '01';
     await nextTick();

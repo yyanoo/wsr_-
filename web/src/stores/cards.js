@@ -74,8 +74,14 @@ export const useCardsStore = defineStore('cards', {
     },
 
     async selectWork(workNo) {
+      const previous = this.currentWork;
       this.currentWork = workNo;
-      if (workNo) await this.loadWork(workNo);
+      try {
+        if (workNo) await this.loadWork(workNo);
+      } catch (err) {
+        this.currentWork = previous; // don't leave the picker on a work that failed to load
+        throw err;
+      }
     },
 
     /** Make sure every work referenced by these card numbers is loaded. */

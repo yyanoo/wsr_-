@@ -17,11 +17,13 @@ const ui = useUiStore();
 const route = useRoute();
 const router = useRouter();
 const workSearch = ref('');
+// OS00 / WSR are generic cards (RULES.commonWorks): still loaded, but not offered as a work to pick
+const selectableWorks = computed(() => cards.works.filter((w) => !RULES.commonWorks.includes(w.workNo)));
 const matchingWorks = computed(() => {
   const search = workSearch.value.trim();
-  if (!search) return cards.works;
+  if (!search) return selectableWorks.value;
   const prefix = `OS${search}`.toUpperCase();
-  return cards.works.filter((work) => work.workNo.toUpperCase().startsWith(prefix));
+  return selectableWorks.value.filter((work) => work.workNo.toUpperCase().startsWith(prefix));
 });
 const currentWorkIsFiltered = computed(() => cards.currentWork
   && !matchingWorks.value.some((work) => work.workNo === cards.currentWork));
@@ -40,7 +42,7 @@ watch(workSearch, (value) => {
   const search = value.trim();
   if (!search) return;
   const workNo = `OS${search}`.toUpperCase();
-  const work = cards.works.find((item) => item.workNo.toUpperCase() === workNo);
+  const work = selectableWorks.value.find((item) => item.workNo.toUpperCase() === workNo);
   if (work) choose(work.workNo);
 });
 
@@ -59,8 +61,8 @@ onMounted(async () => {
     router.replace({ query: {} });
   }
 
-  const first = Object.keys(deck.entries)[0];
-  const defaultWork = (cards.works.find((w) => w.neoStandard) ?? cards.works[0])?.workNo;
+  const first = Object.keys(deck.entries).find((no) => !RULES.commonWorks.includes(workNoOf(no)));
+  const defaultWork = (selectableWorks.value.find((w) => w.neoStandard) ?? selectableWorks.value[0])?.workNo;
   const initial = cards.currentWork ?? deck.workNo ?? (first && workNoOf(first)) ?? defaultWork;
   if (initial) {
     cards.currentWork = null;
