@@ -116,11 +116,25 @@
   ],
   "works": [
     {
+      "workNo": "OS00",
+      "neoStandard": null,
+      "count": 2,
+      "pictures": 2,
+      "expansions": [
+        "PR"
+      ],
+      "file": "cards/OS00.json"
+    },
+    {
       "workNo": "OS01",
       "neoStandard": "ゆずソフト",
       "count": 116,
       "pictures": 293,
-      "expansions": ["R01", "R01-T", "PR"],
+      "expansions": [
+        "R01",
+        "R01-T",
+        "PR"
+      ],
       "file": "cards/OS01.json"
     },
     {
@@ -128,7 +142,11 @@
       "neoStandard": "魔法少女にあこがれて",
       "count": 113,
       "pictures": 277,
-      "expansions": ["R02", "R02-T", "PR"],
+      "expansions": [
+        "R02",
+        "R02-T",
+        "PR"
+      ],
       "file": "cards/OS02.json"
     },
     {
@@ -136,7 +154,10 @@
       "neoStandard": "HARUKAZE",
       "count": 105,
       "pictures": 254,
-      "expansions": ["R03", "PR"],
+      "expansions": [
+        "R03",
+        "PR"
+      ],
       "file": "cards/OS03.json"
     },
     {
@@ -144,7 +165,10 @@
       "neoStandard": "異種族レビュアーズ",
       "count": 103,
       "pictures": 221,
-      "expansions": ["R04", "PR"],
+      "expansions": [
+        "R04",
+        "PR"
+      ],
       "file": "cards/OS04.json"
     },
     {
@@ -152,7 +176,10 @@
       "neoStandard": "sprite",
       "count": 105,
       "pictures": 231,
-      "expansions": ["R05", "PR"],
+      "expansions": [
+        "R05",
+        "PR"
+      ],
       "file": "cards/OS05.json"
     },
     {
@@ -160,7 +187,10 @@
       "neoStandard": "枕",
       "count": 103,
       "pictures": 228,
-      "expansions": ["R06", "PR"],
+      "expansions": [
+        "R06",
+        "PR"
+      ],
       "file": "cards/OS06.json"
     },
     {
@@ -168,7 +198,10 @@
       "neoStandard": "Lose＆Whisp",
       "count": 104,
       "pictures": 230,
-      "expansions": ["R07", "PR"],
+      "expansions": [
+        "R07",
+        "PR"
+      ],
       "file": "cards/OS07.json"
     },
     {
@@ -176,7 +209,10 @@
       "neoStandard": "AQUAPLUS",
       "count": 106,
       "pictures": 233,
-      "expansions": ["R08", "PR"],
+      "expansions": [
+        "R08",
+        "PR"
+      ],
       "file": "cards/OS08.json"
     },
     {
@@ -184,7 +220,10 @@
       "neoStandard": "アリスソフト",
       "count": 105,
       "pictures": 230,
-      "expansions": ["R09", "PR"],
+      "expansions": [
+        "R09",
+        "PR"
+      ],
       "file": "cards/OS09.json"
     },
     {
@@ -192,7 +231,10 @@
       "neoStandard": "Navel",
       "count": 106,
       "pictures": 237,
-      "expansions": ["R10", "PR"],
+      "expansions": [
+        "R10",
+        "PR"
+      ],
       "file": "cards/OS10.json"
     },
     {
@@ -200,7 +242,10 @@
       "neoStandard": "Purple software",
       "count": 107,
       "pictures": 227,
-      "expansions": ["R11", "PR"],
+      "expansions": [
+        "R11",
+        "PR"
+      ],
       "file": "cards/OS11.json"
     },
     {
@@ -208,7 +253,10 @@
       "neoStandard": "ぬきたし THE ANIMATION",
       "count": 103,
       "pictures": 215,
-      "expansions": ["R12", "PR"],
+      "expansions": [
+        "R12",
+        "PR"
+      ],
       "file": "cards/OS12.json"
     },
     {
@@ -216,8 +264,21 @@
       "neoStandard": "オーガスト",
       "count": 104,
       "pictures": 229,
-      "expansions": ["R13", "PR"],
+      "expansions": [
+        "R13",
+        "PR"
+      ],
       "file": "cards/OS13.json"
+    },
+    {
+      "workNo": "WSR",
+      "neoStandard": null,
+      "count": 1,
+      "pictures": 1,
+      "expansions": [
+        "PR"
+      ],
+      "file": "cards/WSR.json"
     }
   ]
 }
