@@ -51,5 +51,19 @@ test('warns when theme storage is unavailable', () => {
   ui.initializeTheme();
   ui.toggleTheme();
   assert.equal(attributes['data-bs-theme'], 'dark');
-  assert.deepEqual(warnings, ['無法讀取主題設定，使用淺色模式', '無法儲存主題設定']);
+  assert.deepEqual(warnings, ['無法讀取主題設定，使用系統預設', '無法儲存主題設定']);
+});
+
+test('follows the system color scheme when nothing is saved', () => {
+  localStorage.getItem = (key) => storage.get(key) ?? null;
+  storage.clear();
+  globalThis.window = { matchMedia: () => ({ matches: true }) };
+  try {
+    const ui = useUiStore(createPinia());
+    ui.initializeTheme();
+    assert.equal(ui.theme, 'dark');
+    assert.equal(attributes['data-bs-theme'], 'dark');
+  } finally {
+    delete globalThis.window;
+  }
 });

@@ -3,6 +3,15 @@ import { defineStore } from 'pinia';
 let seq = 0;
 const THEME_KEY = 'wsr.theme';
 
+/** Browser's preferred color scheme; 'light' when matchMedia is unavailable (e.g. Node tests). */
+const systemTheme = () => {
+  try {
+    return globalThis.window?.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  } catch {
+    return 'light';
+  }
+};
+
 export const useUiStore = defineStore('ui', {
   state: () => ({ toasts: [], theme: 'light' }),
   actions: {
@@ -13,14 +22,12 @@ export const useUiStore = defineStore('ui', {
           this.theme = saved;
         } else {
           // 優先取得瀏覽器預設主題偏好
-          const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-          this.theme = prefersDark ? 'dark' : 'light';
+          this.theme = systemTheme();
           if (saved !== null) this.toast('已儲存的主題無效，使用系統預設', 'warning');
         }
       } catch {
         // 無法讀取時使用瀏覽器預設
-        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-        this.theme = prefersDark ? 'dark' : 'light';
+        this.theme = systemTheme();
         this.toast('無法讀取主題設定，使用系統預設', 'warning');
       }
       document.documentElement.setAttribute('data-bs-theme', this.theme);
