@@ -1,6 +1,6 @@
 import { defineStore } from 'pinia';
 import { useCardsStore, workNoOf } from './cards.js';
-import { RULES, validateDeck } from '../utils/deckRules.js';
+import { RULES, restrictionOf, validateDeck } from '../utils/deckRules.js';
 import { artEntries, encodeDeck, decodeDeck } from '../utils/deckCode.js';
 import { publishDeck } from '../api/decklog.js';
 
@@ -86,6 +86,14 @@ export const useDeckStore = defineStore('deck', {
       if (this.total >= RULES.deckSize) return `牌組已達 ${RULES.deckSize} 張`;
       if ((this.nameCount.get(card.name) ?? 0) >= RULES.maxSameName) return `同名卡最多 ${RULES.maxSameName} 張`;
       if (card.type === 'CX' && this.stats.types.CX >= RULES.maxClimax) return `高潮卡最多 ${RULES.maxClimax} 張`;
+      const restriction = restrictionOf(card);
+      if (restriction?.max === 0) return `「${card.name}」為禁止卡`;
+      if (restriction) {
+        const used = this.items
+          .filter((i) => restrictionOf(i.card)?.key === restriction.key)
+          .reduce((n, i) => n + i.count, 0);
+        if (used >= restriction.max) return `「${card.name}」為限制卡，最多 ${restriction.max} 張`;
+      }
       const wasEmpty = this.total === 0;
       const versions = artEntries(card.cardNo, this.entries[card.cardNo] ?? 0, this.arts[card.cardNo]);
       const version = versions.find((v) => v.cardNo === pictureCardNo);

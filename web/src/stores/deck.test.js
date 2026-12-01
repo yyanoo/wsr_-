@@ -138,3 +138,26 @@ test('old empty drafts and saved decks do not retain a work', async () => {
   }), null);
   assert.equal(deck.workNo, 'OS02');
 });
+
+test('banned and limited cards are refused when adding', async () => {
+  const { RULES } = await server.ssrLoadModule('/src/utils/deckRules.js');
+  const saved = { banned: RULES.banned, limited: RULES.limited };
+  RULES.banned = [card.cardNo];
+  RULES.limited = {};
+  try {
+    storage.clear();
+    const pinia = createPinia();
+    useCardsStore(pinia).cardsByWork.OS01 = [card];
+    const deck = useDeckStore(pinia);
+    assert.equal(deck.add(card), '「Card」為禁止卡');
+    assert.equal(deck.total, 0);
+
+    RULES.banned = [];
+    RULES.limited = { [card.cardNo]: 1 };
+    assert.equal(deck.add(card), null);
+    assert.equal(deck.add(card, 'OS01/R01-001SP'), '「Card」為限制卡，最多 1 張');
+    assert.equal(deck.total, 1);
+  } finally {
+    Object.assign(RULES, saved);
+  }
+});
