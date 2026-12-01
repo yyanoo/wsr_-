@@ -9,10 +9,19 @@ export const useUiStore = defineStore('ui', {
     initializeTheme() {
       try {
         const saved = localStorage.getItem(THEME_KEY);
-        if (saved === 'light' || saved === 'dark') this.theme = saved;
-        else if (saved !== null) this.toast('已儲存的主題無效，使用淺色模式', 'warning');
+        if (saved === 'light' || saved === 'dark') {
+          this.theme = saved;
+        } else {
+          // 優先取得瀏覽器預設主題偏好
+          const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          this.theme = prefersDark ? 'dark' : 'light';
+          if (saved !== null) this.toast('已儲存的主題無效，使用系統預設', 'warning');
+        }
       } catch {
-        this.toast('無法讀取主題設定，使用淺色模式', 'warning');
+        // 無法讀取時使用瀏覽器預設
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        this.theme = prefersDark ? 'dark' : 'light';
+        this.toast('無法讀取主題設定，使用系統預設', 'warning');
       }
       document.documentElement.setAttribute('data-bs-theme', this.theme);
     },

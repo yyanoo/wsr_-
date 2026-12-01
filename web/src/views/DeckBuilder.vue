@@ -78,15 +78,11 @@ watch(() => deck.workNo, (w) => { if (w && w !== cards.currentWork) choose(w); }
       <label for="work" class="fw-bold text-nowrap"><i class="bi bi-bookmark-star"></i> 作品</label>
       <div class="input-group work-search">
         <span class="input-group-text" aria-hidden="true">OS</span>
-        <input
-          v-model.trim="workSearch" type="search" inputmode="numeric" class="form-control"
-          placeholder="01" aria-label="搜尋作品編號" aria-describedby="workSearchStatus" :disabled="!cards.works.length"
-        />
+        <input v-model.trim="workSearch" type="search" inputmode="numeric" class="form-control" placeholder="01"
+          aria-label="搜尋作品編號" aria-describedby="workSearchStatus" :disabled="!cards.works.length" />
       </div>
-      <select
-        id="work" :key="workSearch" class="form-select w-auto work-select" :value="cards.currentWork" :disabled="!matchingWorks.length"
-        @change="choose($event.target.value)"
-      >
+      <select id="work" :key="workSearch" class="form-select w-auto work-select" :value="cards.currentWork"
+        :disabled="!matchingWorks.length" @change="choose($event.target.value)">
         <option v-if="currentWorkIsFiltered" :value="cards.currentWork" disabled>
           目前選擇：{{ cards.workLabel(cards.currentWork) }}
         </option>
@@ -97,10 +93,8 @@ watch(() => deck.workNo, (w) => { if (w && w !== cards.currentWork) choose(w); }
       <span id="workSearchStatus" class="small text-body-secondary" role="status">
         <template v-if="cards.works.length && !matchingWorks.length">找不到符合的作品</template>
       </span>
-      <span
-        v-if="deck.workNo && cards.currentWork && deck.workNo !== cards.currentWork && deck.total"
-        class="small text-warning-emphasis"
-      >
+      <span v-if="deck.workNo && cards.currentWork && deck.workNo !== cards.currentWork && deck.total"
+        class="small text-warning-emphasis">
         <i class="bi bi-exclamation-triangle"></i> 目前牌組為 {{ cards.workLabel(deck.workNo) }}
       </span>
     </div>
@@ -115,6 +109,11 @@ watch(() => deck.workNo, (w) => { if (w && w !== cards.currentWork) choose(w); }
 </template>
 
 <style scoped>
-.work-search { width: 8rem; }
-.work-select { max-width: 100%; }
+.work-search {
+  width: 8rem;
+}
+
+.work-select {
+  max-width: 100%;
+}
 </style>
