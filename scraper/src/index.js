@@ -3,6 +3,7 @@
  * Usage:
  *   node src/index.js --all
  *   node src/index.js --expansion R11 [--expansion R01-T]
+ *   node src/index.js --work OS14          (booster + trial deck + PR cards of one OS)
  *   node src/index.js --all --force --out ../web/public/data --concurrency 2
  *
  * Output: cards/<workNo>.json (e.g. cards/OS11.json), one file per OS.
@@ -12,8 +13,8 @@ import { mkdir, readFile, writeFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { fetchExpansions } from './expansions.js';
-import { fetchCardNos } from './list.js';
-import { fetchCard } from './detail.js';
+import { fetchExpansionItems, fetchWorkItems } from './list.js';
+import { toCard } from './detail.js';
 import { mapLimit } from './http.js';
 import { mergeCards, isRaw } from './merge.js';
 import { writeDecklogTitles } from './decklog.js';
@@ -21,11 +22,12 @@ import { writeDecklogTitles } from './decklog.js';
 const here = path.dirname(fileURLToPath(import.meta.url));
 
 function parseArgs(argv) {
-  const args = { all: false, force: false, expansions: [], out: path.resolve(here, '../../web/public/data'), concurrency: 2 };
+  const args = { all: false, force: false, expansions: [], works: [], out: path.resolve(here, '../../web/public/data'), concurrency: 2 };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === '--all') args.all = true;
     else if (a === '--expansion' || a === '-e') args.expansions.push(argv[++i]);
+    else if (a === '--work' || a === '-w') args.works.push(argv[++i]);
     else if (a === '--out') args.out = path.resolve(argv[++i]);
     else if (a === '--concurrency') args.concurrency = Number(argv[++i]);
     else if (a === '--force') args.force = true;
@@ -78,8 +80,8 @@ async function buildWorks(cardsDir) {
 
 async function main() {
   const args = parseArgs(process.argv.slice(2));
-  if (!args.all && args.expansions.length === 0) {
-    console.error('Specify --all or --expansion <code>');
+  if (!args.all && args.expansions.length === 0 && args.works.length === 0) {
+    console.error('Specify --all, --expansion <code> or --work <OSxx>');
     process.exit(1);
   }
 
@@ -89,6 +91,8 @@ async function main() {
   await mkdir(cardsDir, { recursive: true });
 
   const expansions = await fetchExpansions();
+  // Never overwrite expansions.json with an empty list (e.g. after a site redesign)
+  if (!expansions.length) throw new Error('No expansions found on the site — nothing was written');
   console.log(`Found ${expansions.length} expansions: ${expansions.map((e) => e.code).join(', ')}`);
   const targets = args.all ? expansions : expansions.filter((e) => args.expansions.includes(e.code));
   const missing = args.expansions.filter((c) => !expansions.some((e) => e.code === c));
@@ -102,11 +106,43 @@ async function main() {
   const writeIndex = async () => {
     await writeJson(indexFile, {
       updatedAt: new Date().toISOString(),
-      expansions: expansions.map((e) => ({ ...e, count: done.get(e.code)?.count ?? null, scrapedAt: done.get(e.code)?.scrapedAt ?? null })),
+      expansions: expansions.map(({ code, name, category }) => ({ code, name, category, count: done.get(code)?.count ?? null, scrapedAt: done.get(code)?.scrapedAt ?? null })),
       works: await buildWorks(cardsDir),
     });
     if (failures.length) await writeJson(failuresFile, failures);
   };
+
+  const fetchCards = async (items, releaseDate) => {
+    let n = 0;
+    const cards = await mapLimit(items, args.concurrency, async (item) => {
+      try {
+        return await toCard(item, releaseDate);
+      } catch (err) {
+        failures.push({ expansion: item.expansion, cardNo: item.card_number, error: String(err.message ?? err) });
+        return null;
+      } finally {
+        n++;
+        if (n % 20 === 0 || n === items.length) process.stdout.write(`  ${n}/${items.length}\r`);
+      }
+    });
+    return cards.filter(Boolean);
+  };
+
+  for (const work of args.works) {
+    const items = await fetchWorkItems(work);
+    if (!items.length) { console.warn(`No cards found for work ${work}`); continue; }
+    for (const code of new Set(items.map((i) => i.expansion))) {
+      const exp = expansions.find((e) => e.code === code);
+      const list = items.filter((i) => i.expansion === code);
+      console.log(`\n[${work} / ${code}] ${list.length} cards`);
+      const ok = await fetchCards(list, exp?.releaseDate);
+      const written = await writeOsFiles(cardsDir, code, ok);
+      // PR spans many works, so one work does not complete it
+      if (code !== 'PR') done.set(code, { code, count: ok.length, scrapedAt: new Date().toISOString() });
+      console.log(`\n  saved ${ok.length} cards -> ${written.join(', ')}`);
+    }
+    await writeIndex();
+  }
 
   for (const exp of targets) {
     if (!args.force && done.has(exp.code)) {
@@ -114,23 +150,10 @@ async function main() {
       continue;
     }
 
-    const { maxPage, cardNos } = await fetchCardNos(exp.code);
-    console.log(`\n[${exp.code}] ${exp.name}: ${cardNos.length} cards (${maxPage} pages)`);
-
-    let n = 0;
-    const cards = await mapLimit(cardNos, args.concurrency, async (no) => {
-      try {
-        return await fetchCard(no, exp.code);
-      } catch (err) {
-        failures.push({ expansion: exp.code, cardNo: no, error: String(err.message ?? err) });
-        return null;
-      } finally {
-        n++;
-        if (n % 20 === 0 || n === cardNos.length) process.stdout.write(`  ${n}/${cardNos.length}\r`);
-      }
-    });
-
-    const ok = cards.filter(Boolean);
+    const items = await fetchExpansionItems(exp.code);
+    console.log(`\n[${exp.code}] ${exp.name}: ${items.length} cards`);
+    if (!items.length) { console.warn('  no cards returned, skipped'); continue; }
+    const ok = await fetchCards(items, exp.releaseDate);
     const written = await writeOsFiles(cardsDir, exp.code, ok);
     done.set(exp.code, { code: exp.code, count: ok.length, scrapedAt: new Date().toISOString() });
     await writeIndex();

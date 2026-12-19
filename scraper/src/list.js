@@ -1,27 +1,32 @@
-import * as cheerio from 'cheerio';
-import { getHtml } from './http.js';
+import { getApi } from './http.js';
 
-function extractCardNos(html) {
-  const $ = cheerio.load(html);
-  const nos = [];
-  $('a[href*="cardno="]').each((_, el) => {
-    const href = $(el).attr('href');
-    const m = href.match(/[?&]cardno=([^&]+)/);
-    if (m) nos.push(decodeURIComponent(m[1]));
-  });
-  return nos;
+const PER_PAGE = 100;
+
+/** Every item of a card search, following the pages. Throws if the result is incomplete. */
+async function fetchAll(query) {
+  const items = new Map();
+  let total = 0;
+  for (let page = 1; ; page++) {
+    const data = await getApi('list', { ...query, sort: 'new', page, per_page: PER_PAGE });
+    total = data.total;
+    for (const item of data.items) items.set(item.card_number, item);
+    if (!data.items.length || page * data.per_page >= total) break;
+  }
+  if (items.size !== total) throw new Error(`Incomplete card list: got ${items.size} of ${total}`);
+  return [...items.values()];
 }
 
-/** Return every card number of an expansion (page 1 + AJAX pages). */
-export async function fetchCardNos(expansion) {
-  const exp = encodeURIComponent(expansion);
-  const first = await getHtml(`/cardlist/searchresults/?expansion=${exp}&view=image`);
-  const maxPage = Number(first.match(/max_page\s*=\s*(\d+)/)?.[1] ?? 1);
+/** Cards of one expansion, e.g. R14. */
+export const fetchExpansionItems = async (code) =>
+  (await fetchAll({ title: code })).filter((i) => i.expansion === code);
 
-  const nos = extractCardNos(first);
-  for (let page = 2; page <= maxPage; page++) {
-    const html = await getHtml(`/cardlist/cardsearch_ex?expansion=${exp}&view=image&page=${page}`);
-    nos.push(...extractCardNos(html));
-  }
-  return { maxPage, cardNos: [...new Set(nos)] };
+/** Cards of one work (booster + trial deck + PR), e.g. OS14. */
+export const fetchWorkItems = async (workNo) =>
+  (await fetchAll({ keyword: workNo, 'keyword_type[]': 'no' })).filter((i) => i.title_number === workNo);
+
+/** Find a single card by its exact number. */
+export async function fetchItem(cardNo) {
+  const item = (await fetchAll({ keyword: cardNo, 'keyword_type[]': 'no' })).find((i) => i.card_number === cardNo);
+  if (!item) throw new Error(`Card not found: ${cardNo}`);
+  return item;
 }

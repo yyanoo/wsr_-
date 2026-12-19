@@ -9,6 +9,7 @@ cd scraper
 npm install
 npm run scrape                       # 全部系列
 node src/index.js --expansion R11    # 單一系列（可重複 -e）
+node src/index.js --work OS14         # 單一作品（補充包 + 預組 + PR，可重複 -w）
 node src/index.js --all --concurrency 2 --out ../web/public/data
 ```
 
@@ -25,10 +26,13 @@ web/public/data/
 
 ## 流程
 
-1. `/cardlist/` → 解析 `<select name="expansion">` 取得系列清單
-2. `/cardlist/searchresults/?expansion=X` → 第 1 頁卡號 + `max_page`
-3. `/cardlist/cardsearch_ex?expansion=X&view=image&page=N` → 其餘頁卡號
-4. `/cardlist/?cardno=...&expansion=X` → 單卡詳細頁 → Card
+使用官網卡牌列表的 JSON API（`https://ws-rose.com/manage/card-list-user/`）：
+
+1. `createSearchForm`、`products` → 系列清單與發售日
+2. `list?title=R14&page=N&per_page=100` → 該系列全部卡片（`--work` 則以作品番号搜尋）
+3. `detail?id=...` → 只用於沒有發售日的 PR 卡，取得使用可能日
+
+抓不到系列清單時會中止，不會覆蓋 `expansions.json`。
 
 不使用快取，直接輸出 JSON。每完成一個系列，就依卡片的作品番号寫入／合併到 `cards/OSxx.json`，並更新 `expansions.json`；
 `expansions.json` 中已有張數的系列重跑時會跳過（中斷後可接續），加 `--force` 可強制重抓。

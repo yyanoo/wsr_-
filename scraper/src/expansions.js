@@ -1,29 +1,22 @@
-import * as cheerio from 'cheerio';
-import { getHtml } from './http.js';
+import { getApi } from './http.js';
 
-const CATEGORY = { 1: 'booster', 2: 'trial', 99: 'pr' };
+const CATEGORY = { pack: 'booster', deck: 'trial', pr: 'pr' };
+const categoryOf = (code, type) =>
+  (code === 'PR' ? 'pr' : /-T$/.test(code) ? 'trial' : /^R\d+$/.test(code) ? 'booster' : CATEGORY[type] ?? type ?? null);
 
-/** Parse the expansion <select> on /cardlist/ into a list. */
+/** Expansion list from the search form, with release dates from the product list. */
 export async function fetchExpansions() {
-  const $ = cheerio.load(await getHtml('/cardlist/'));
-  const list = [];
-  $('select[name="expansion"] option').each((_, el) => {
-    const code = $(el).attr('value');
-    if (!code) return;
-    const category = $(el).attr('data-category');
-    list.push({
-      code,
-      name: $(el).text().trim(),
-      category: CATEGORY[category] ?? category ?? null,
-    });
-  });
-  // Fallback: any <option> whose value looks like an expansion code
-  if (list.length === 0) {
-    $('option[data-category]').each((_, el) => {
-      const code = $(el).attr('value');
-      if (code) list.push({ code, name: $(el).text().trim(), category: CATEGORY[$(el).attr('data-category')] ?? null });
-    });
-  }
-  // The page has more than one search form, so dedupe by code
-  return [...new Map(list.map((e) => [e.code, e])).values()];
+  const form = await getApi('createSearchForm');
+  const fields = (form.items ?? []).flatMap((g) => g.fields ?? []);
+  const titles = fields.find((f) => f.name === 'title')?.master ?? {};
+
+  const { products = [] } = await getApi('products');
+  const byCode = new Map(products.flatMap((y) => y.items ?? []).map((p) => [p.code, p]));
+
+  return Object.entries(titles).map(([code, name]) => ({
+    code,
+    name: String(name).trim(),
+    category: categoryOf(code, byCode.get(code)?.type),
+    releaseDate: byCode.get(code)?.date?.replace(/\./g, '-') || null,
+  }));
 }

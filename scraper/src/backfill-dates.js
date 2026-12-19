@@ -1,4 +1,4 @@
-// Fill releaseDate / products for cards that have no releaseDate, by re-reading their reference page.
+// Fill releaseDate for cards that have no releaseDate, by looking them up again.
 // Writes each OS file as soon as it is done.  Usage: node src/backfill-dates.js
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -19,8 +19,7 @@ for (const f of (await readdir(dir)).filter((f) => f.endsWith('.json')).sort()) 
   await mapLimit(todo, 2, async (c) => {
     const pic = c.pictures.find((p) => p.cardNo === c.cardNo) ?? c.pictures[0];
     try {
-      const fresh = await fetchCard(pic.cardNo, pic.expansion);
-      c.products = fresh.products;
+      const fresh = await fetchCard(pic.cardNo);
       if (fresh.releaseDate) { c.releaseDate = fresh.releaseDate; filled++; }
     } catch (err) {
       failed++;

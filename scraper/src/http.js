@@ -4,8 +4,14 @@ const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 const DELAY_MS = Number(process.env.DELAY_MS ?? 600);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-/** GET a page as text with retry and polite delay. */
-export async function getHtml(url) {
+/** Call the card list JSON API, e.g. getApi('list', { title: 'R14' }). */
+export async function getApi(endpoint, params = {}) {
+  const qs = new URLSearchParams(params).toString();
+  return JSON.parse(await getText(`/manage/card-list-user/${endpoint}${qs ? `?${qs}` : ''}`));
+}
+
+/** GET a URL as text with retry and polite delay. */
+async function getText(url) {
   const full = url.startsWith('http') ? url : BASE + url;
   let lastErr;
   for (let attempt = 0; attempt < 4; attempt++) {
