@@ -1,0 +1,4427 @@
+[
+  {
+    "cardNo": "OS14/R14-001",
+    "baseNo": "OS14/R14-001",
+    "name": "秋夜の出会い 愛理",
+    "kana": "シュウヤノデアイ アイリ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "yellow",
+    "level": 0,
+    "cost": 0,
+    "power": 1500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "努力家"
+    ],
+    "text": "【永】 他のあなたの〈同OS〉のキャラがいるなら、このカードのパワーを＋1500。\n【自】 相手のアタックフェイズの始めに、このカードの正面に相手のキャラがいるなら、あなたはこのカードを前列のキャラのいない枠に動かしてよい。",
+    "flavor": "はい。\nお兄さんですよね？",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_001.png",
+        "cardNo": "OS14/R14-001",
+        "rarity": "RR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-001&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_001ofr.png",
+        "cardNo": "OS14/R14-001OFR",
+        "rarity": "OFR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-001OFR&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_001ssp.png",
+        "cardNo": "OS14/R14-001SSP",
+        "rarity": "SSP",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-001SSP&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-002",
+    "baseNo": "OS14/R14-002",
+    "name": "隣を歩む靴音 愛理",
+    "kana": "トナリヲアユムクツオト アイリ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "yellow",
+    "level": 1,
+    "cost": 0,
+    "power": 2500,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "努力家"
+    ],
+    "text": "【永】【リンク】 ましろ色\n【永】 他のあなたの〈同OS〉のキャラが2枚以上なら、このカードのパワーを＋3000。\n【自】【CXコンボ】 このカードのバトル相手が【リバース】した時、あなたのCX置場に「『二人』の色は」があるなら、あなたは自分の控え室のトリガーアイコンに【ソウル】があるキャラを1枚選び、手札に戻すかストックにしてよい。",
+    "flavor": "瓜生くんってホンっっト、つき合ってくれちゃうんだから……",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_002.png",
+        "cardNo": "OS14/R14-002",
+        "rarity": "RR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-002&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_002ofr.png",
+        "cardNo": "OS14/R14-002OFR",
+        "rarity": "OFR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-002OFR&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_002sp.png",
+        "cardNo": "OS14/R14-002SP",
+        "rarity": "SP",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-002SP&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-003",
+    "baseNo": "OS14/R14-003",
+    "name": "一ノ瀬美夕",
+    "kana": "イチノセミユ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "yellow",
+    "level": 0,
+    "cost": 0,
+    "power": 500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "姉"
+    ],
+    "text": "【自】 このカードが手札から登場した時、あなたは自分のクロックを1枚選び、手札に戻してよい。そうしたら、あなたは自分の手札を1枚選び、クロックにする。\n【自】［(1) 手札を1枚控え室に置く］ このカードが手札から登場した時、コストを払ってよい。そうしたら、あなたは自分の控え室のキャラを1枚選び、手札に戻す。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_003.png",
+        "cardNo": "OS14/R14-003",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-003&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_003s.png",
+        "cardNo": "OS14/R14-003S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-003S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-004",
+    "baseNo": "OS14/R14-004",
+    "name": "風呂上がりの誘い 美桜",
+    "kana": "フロアガリノサソイ ミオ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "yellow",
+    "level": 0,
+    "cost": 0,
+    "power": 1000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "幼馴染"
+    ],
+    "text": "【自】 このカードが手札から登場した時、あなたは自分の山札の上から1枚を公開する。そのカードが〈同OS〉のキャラなら、あなたは自分のキャラを1枚選び、そのターン中、パワーを＋2000。\n【自】 このカードが【リバース】した時、あなたは自分の山札の上から1枚を公開する。そのカードのレベルが2以上なら、あなたはこのカードを手札に戻してよい。",
+    "flavor": "えと……さっき、ぜんぶ見ちゃったよね？",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_004.png",
+        "cardNo": "OS14/R14-004",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-004&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_004s.png",
+        "cardNo": "OS14/R14-004SR",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-004SR&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-005",
+    "baseNo": "OS14/R14-005",
+    "name": "お嬢様の節約術 愛理",
+    "kana": "オジョウサマノセツヤクジュツ アイリ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "yellow",
+    "level": 0,
+    "cost": 0,
+    "power": 1500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "努力家"
+    ],
+    "text": "【永】 後列にこのカードがいるなら、このカードは《お弁当》を得る。\n【自】 このカードが手札から登場した時、あなたは自分のキャラを1枚選び、そのターン中、次の能力を与える。『【自】 このカードのバトル相手が【リバース】した時、あなたは他の自分のキャラを1枚選び、【レスト】し、後列のキャラのいない枠に動かす。』\n【自】 あなたのCXがCX置場に置かれた時、あなたは自分のキャラを1枚選び、次の相手のターンの終わりまで、パワーを＋500。",
+    "flavor": "もう少し経ったら、値引きシール、お総菜に貼られるわよね……",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_005.png",
+        "cardNo": "OS14/R14-005",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-005&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_005s.png",
+        "cardNo": "OS14/R14-005S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-005S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-006",
+    "baseNo": "OS14/R14-006",
+    "name": "乗り越えたトラウマ 美桜",
+    "kana": "ノリコエタトラウマ ミオ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "yellow",
+    "level": 0,
+    "cost": 0,
+    "power": 1500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "幼馴染"
+    ],
+    "text": "【自】［このカードを控え室に置く］ 他のあなたの〈同OS〉のキャラが舞台から控え室に置かれた時、後列にこのカードがいるなら、コストを払ってよい。そうしたら、そのキャラをそのキャラがいた枠に【レスト】して置く。\n【起】［このカードを【レスト】する］ あなたは自分の〈同OS〉のキャラを1枚選び、そのターン中、パワーを＋1500。",
+    "flavor": "美桜「ひっく……うぅ、ユウくんか無事で、良かったよぉ……。\n私、私……ひっく、ふぇぇぇ……」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_006.png",
+        "cardNo": "OS14/R14-006",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-006&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_006s.png",
+        "cardNo": "OS14/R14-006S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-006S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-007",
+    "baseNo": "OS14/R14-007",
+    "name": "母娘の和解 愛理",
+    "kana": "オヤコノワカイ アイリ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "yellow",
+    "level": 0,
+    "cost": 0,
+    "power": 2500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "努力家"
+    ],
+    "text": "【自】［手札を1枚クロックにする］ このカードが手札から登場した時、コストを払ってよい。そうしたら、あなたは自分の山札の『【リンク】 ましろ色』を持つキャラを1枚までサーチし手札に加える。",
+    "flavor": "愛理＆新吾「改めて、正式統合に向けて、がんばってくださいっ」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_007.png",
+        "cardNo": "OS14/R14-007",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-007&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_007s.png",
+        "cardNo": "OS14/R14-007S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-007S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-008",
+    "baseNo": "OS14/R14-008",
+    "name": "こぼれた本音 愛理",
+    "kana": "コボレタホンネ アイリ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "yellow",
+    "level": 1,
+    "cost": 0,
+    "power": 4000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "努力家"
+    ],
+    "text": "【自】 あなたのCX置場に『【リンク】 ましろ色』を持つCXが置かれた時、あなたは自分の山札を上から1枚見て、山札の上か控え室に置き、そのターン中、このカードは次の能力を得る。『【自】 このカードのバトル相手が【リバース】した時、あなたは自分の山札の上から1枚を公開する。そのカードが『【リンク】 ましろ色』を持つキャラなら手札に加える。』\n【自】 このカードがアタックした時、そのターン中、このカードのパワーを＋Ｘ。Ｘはあなたの舞台のキャラの持つ色の合計×1000に等しい。",
+    "flavor": "……あた、し",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_008.png",
+        "cardNo": "OS14/R14-008",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-008&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_008s.png",
+        "cardNo": "OS14/R14-008S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-008S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-009",
+    "baseNo": "OS14/R14-009",
+    "name": "朝日と雪景色と 新吾＆愛理",
+    "kana": "アサヒトユキゲシキト シンゴ＆アイリ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "yellow",
+    "level": 2,
+    "cost": 1,
+    "power": 4500,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "努力家"
+    ],
+    "text": "【永】 あなたのターン中、他のあなたの〈同OS〉のキャラすべてに、パワーを＋2000。\n【永】 記憶 このカードのマーカーがあり、あなたの思い出置場に「ましろ色シンフォニー」があるなら、他のあなたのカード名に「愛理」を含むキャラすべてに、次の2つの能力を与える。『【永】 このカードはこのカードの表向きのマーカーすべての色を得る。』『【自】 このカードが手札から登場した時、あなたは自分の控え室のカードを1枚選び、表向きでこのカードのマーカーにしてよい。』\n【自】 このカードが手札から登場した時、あなたは自分の控え室の「瓜生新吾」を1枚選び、表向きでこのカードのマーカーにしてよい。",
+    "flavor": "愛理「うん、あったかい……、大事にされてるって感じ、する……」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_009.png",
+        "cardNo": "OS14/R14-009",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-009&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_009s.png",
+        "cardNo": "OS14/R14-009S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-009S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-010",
+    "baseNo": "OS14/R14-010",
+    "name": "男性恐怖症 美桜",
+    "kana": "ダンセイキョウフショウ ミオ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "yellow",
+    "level": 1,
+    "cost": 0,
+    "power": 2500,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "幼馴染"
+    ],
+    "text": "【永】 このカードのマーカーがあるなら、このカードは《涙》と次の能力を得る。『【永】 応援 このカードの前のあなたのキャラすべてに、パワーを＋1000。』\n【自】 あなたがレベルアップした時、あなたはこのカードのマーカーをすべて控え室に置く。\n【起】［このカードを【レスト】する］ このカードのマーカーがないなら、あなたは自分の控え室の「浅葉悠真」を1枚選び、表向きでこのカードのマーカーにする。",
+    "flavor": "なぁに、ユウくん？",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_010.png",
+        "cardNo": "OS14/R14-010",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-010&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_010s.png",
+        "cardNo": "OS14/R14-010S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-010S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-011",
+    "baseNo": "OS14/R14-011",
+    "name": "八塚万智",
+    "kana": "ヤツヅカマチ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "yellow",
+    "level": 1,
+    "cost": 0,
+    "power": 5000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "先生"
+    ],
+    "text": "【永】 他のあなたの、「瓜生新吾」と「椋梨隼太」がいるなら、このカードのパワーを＋2000し、このカードは《妄想》を得る。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_011.png",
+        "cardNo": "OS14/R14-011",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-011&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_011s.png",
+        "cardNo": "OS14/R14-011S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-011S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-012",
+    "baseNo": "OS14/R14-012",
+    "name": "花壇の手入れ 美桜",
+    "kana": "カダンノテイレ ミオ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "yellow",
+    "level": 2,
+    "cost": 1,
+    "power": 2500,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "幼馴染"
+    ],
+    "text": "【自】［(1)］ あなたがこのカードの『助太刀』を使った時、あなたの舞台のキャラの持つ色の合計が4色以上なら、コストを払ってよい。そうしたら、あなたは自分の控え室のカードすべてを、山札に戻し、その山札をシャッフルする。\n【起】【カウンター】 助太刀2500 レベル2 ［(1) 手札のこのカードを控え室に置く］",
+    "flavor": "えへへ、任せてっ。 ここくらいから始めれば良い？",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_012.png",
+        "cardNo": "OS14/R14-012",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-012&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_012s.png",
+        "cardNo": "OS14/R14-012S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-012S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-013",
+    "baseNo": "OS14/R14-013",
+    "name": "母娘の和解 蘭華",
+    "kana": "オヤコノワカイ ランカ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "yellow",
+    "level": 2,
+    "cost": 1,
+    "power": 3000,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "先生"
+    ],
+    "text": "【永】【CXコンボ】 他のあなたのすべての領域の「『二人』の色は」のトリガーアイコンに【ソウル】を与える。\n【永】 応援 このカードの前のあなたのキャラすべてに、パワーを＋Ｘ。Ｘはそのキャラのレベル×500に等しい。\n【起】［このカードを【レスト】する］ あなたは自分の山札の上から1枚を公開する。そのカードのトリガーアイコンに【ソウル】があるなら、あなたは自分のキャラを2枚まで選び、そのターン中、パワーを＋2000。",
+    "flavor": "改めて、任せときなさい",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_013.png",
+        "cardNo": "OS14/R14-013",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-013&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_013s.png",
+        "cardNo": "OS14/R14-013S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-013S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-014",
+    "baseNo": "OS14/R14-014",
+    "name": "寂しげな眼差し 愛理",
+    "kana": "サミシゲナマナザシ アイリ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "yellow",
+    "level": 2,
+    "cost": 2,
+    "power": 1000,
+    "soul": 2,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "努力家"
+    ],
+    "text": "【自】 このカードが手札から登場した時、あなたは自分の山札の上から3枚を、控え室に置く。それらのカードにCXがあるなら、あなたは相手のキャラを4枚まで選び、思い出にする。あなたはそれらのキャラを裏向きにシャッフルし、それぞれを舞台のキャラのいない別々の枠に裏向きに置く。それらのキャラを表向きにする。\n【自】 このカードが【リバース】した時、このカードのバトル相手のレベルが2以下なら、あなたはそのキャラをストックにしてよい。そうしたら、あなたは相手のストックの下から1枚を、控え室に置く。",
+    "flavor": "万智「では皆さん、新しい席ではじめましてになるのかしら……、\nサクサクッと進んで先生安心しちゃった」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_014.png",
+        "cardNo": "OS14/R14-014",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-014&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_014s.png",
+        "cardNo": "OS14/R14-014S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-014S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-015",
+    "baseNo": "OS14/R14-015",
+    "name": "神社の娘巫女 美桜",
+    "kana": "ジンジャノムスメミコ ミオ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "yellow",
+    "level": 3,
+    "cost": 2,
+    "power": 9000,
+    "soul": 2,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "幼馴染"
+    ],
+    "text": "【永】 あなたのクロック置場に「風呂上がりの誘い 美桜」があるなら、あなたの手札のこのカードのレベルを－1。\n【自】 このカードが手札から登場した時、あなたは2枚まで引き、自分の手札を1枚選び、控え室に置く。\n【自】【CXコンボ】 このカードがアタックした時、CX置場に「電柱一本分先の未来へ」があるなら、あなたは自分の山札の上から1枚を公開する。そのカードが〈同OS〉のキャラかイベントなら、次の相手のターンの終わりまで、このカードのパワーを＋1500し、このカードは次の能力を得る。『【自】 相手のアタックフェイズの始めに、相手のキャラすべてに、そのターン中、ソウルを－1。』",
+    "flavor": "ふんふんふ〜ん、綺麗になーれー",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_015.png",
+        "cardNo": "OS14/R14-015",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-015&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_015s.png",
+        "cardNo": "OS14/R14-015S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-015S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-016",
+    "baseNo": "OS14/R14-016",
+    "name": "動物は苦手 愛理",
+    "kana": "ドウブツハニガテ アイリ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "yellow",
+    "level": 3,
+    "cost": 2,
+    "power": 11000,
+    "soul": 2,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "努力家"
+    ],
+    "text": "【永】 相手の《動物》のキャラがいるなら、このカードはアタックできない。\n【自】【ターン1】 このカードが手札から登場したターン中、このカードの与えたダメージがキャンセルされた時、あなたは自分の山札の上から1枚を、控え室に置き、相手にＸダメージを与える。Ｘはそのカードのレベル＋1に等しい。",
+    "flavor": "ええまあ……こ、ここ、こんにちは天羽先輩……",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_016.png",
+        "cardNo": "OS14/R14-016",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-016&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_016s.png",
+        "cardNo": "OS14/R14-016S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-016S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-017",
+    "baseNo": "OS14/R14-017",
+    "name": "『二人』の色は",
+    "kana": "『フタリ』ノイロハ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CX",
+    "color": "yellow",
+    "level": null,
+    "cost": null,
+    "power": null,
+    "soul": 0,
+    "trigger": [
+      "choice"
+    ],
+    "traits": [],
+    "text": "【永】【リンク】 ましろ色\n【永】 あなたのキャラすべてに、パワーを＋1000し、ソウルを＋1。\n（【チョイス】：このカードがトリガーした時、あなたの控え室のトリガーアイコンに【ソウル】があるキャラを1枚選び、手札に戻すかストックにしてよい）",
+    "flavor": "あたしっ……瓜生が好きなんだ、そうなんだ、\nもうとっくに違うあたしになってたんだあぁ……",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_017.png",
+        "cardNo": "OS14/R14-017",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-017&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_017s.png",
+        "cardNo": "OS14/R14-017S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-017S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-018",
+    "baseNo": "OS14/R14-018",
+    "name": "電柱一本分先の未来へ",
+    "kana": "デンチュウイッポンブンサキノミライヘ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CX",
+    "color": "yellow",
+    "level": null,
+    "cost": null,
+    "power": null,
+    "soul": 0,
+    "trigger": [
+      "soul",
+      "bounce"
+    ],
+    "traits": [],
+    "text": "【永】 あなたのキャラすべてに、パワーを＋1000し、ソウルを＋1。\n（【リターン】：このカードがトリガーした時、相手のキャラを1枚選び、手札に戻してよい）",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_018.png",
+        "cardNo": "OS14/R14-018",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-018&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_018s.png",
+        "cardNo": "OS14/R14-018S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-018S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-019",
+    "baseNo": "OS14/R14-019",
+    "name": "野良メイド アンジェ",
+    "kana": "ノラメイド アンジェ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 0,
+    "cost": 0,
+    "power": 500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "メイド"
+    ],
+    "text": "【自】［手札を1枚控え室に置く］ このカードが手札から登場した時、コストを払ってよい。そうしたら、あなたは自分の山札の上から1枚を公開し、自分の控え室のレベルＸ以下のキャラを1枚選び、手札に戻す。Ｘは公開されたカードのレベルに等しい。\n【自】［(2)］ このカードが舞台から控え室に置かれた時、コストを払ってよい。そうしたら、あなたは自分の控え室の〈同OS〉のキャラを1枚選び、手札に戻す。",
+    "flavor": "おかえりなさいませ〜っ♪",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_019.png",
+        "cardNo": "OS14/R14-019",
+        "rarity": "RR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-019&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_019ofr.png",
+        "cardNo": "OS14/R14-019OFR",
+        "rarity": "OFR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-019OFR&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_019ssp.png",
+        "cardNo": "OS14/R14-019SSP",
+        "rarity": "SSP",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-019SSP&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-020",
+    "baseNo": "OS14/R14-020",
+    "name": "無防備な妹 こなみ",
+    "kana": "ムボウビナイモウト コナミ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 3,
+    "cost": 2,
+    "power": 10000,
+    "soul": 2,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "妹"
+    ],
+    "text": "【自】 このカードが手札から登場した時、あなたは自分のクロックの上から1枚を、控え室に置いてよい。\n【自】【CXコンボ】［(2) 手札を1枚控え室に置く］ このカードがアタックした時、CX置場に「桜舞う通学路」があり、あなたの舞台のキャラの持つ色の合計が4色以上なら、コストを払ってよい。そうしたら、あなたは自分の山札の上から5枚を、控え室に置き、次の行動をＸ回行う。『相手に2ダメージを与え、そのターン中、このカードのパワーを＋2500。』Ｘはこの効果で控え室に置かれたCXの枚数に等しい。",
+    "flavor": "別にノックなんてしなくてもいいのに",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_020.png",
+        "cardNo": "OS14/R14-020",
+        "rarity": "RR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-020&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_020ofr.png",
+        "cardNo": "OS14/R14-020OFR",
+        "rarity": "OFR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-020OFR&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_020sp.png",
+        "cardNo": "OS14/R14-020SP",
+        "rarity": "SP",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-020SP&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-021",
+    "baseNo": "OS14/R14-021",
+    "name": "浅葉悠真",
+    "kana": "アサバユウマ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 0,
+    "cost": 0,
+    "power": 500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと"
+    ],
+    "text": "【永】 このカードはこのカードの表向きのマーカーすべての色を得る。\n【自】 このカードが手札から登場した時、あなたは自分の控え室のカードを1枚選び、表向きでこのカードのマーカーにしてよい。\n【起】 集中 ［(1) あなたのキャラを2枚【レスト】する］ あなたは自分の山札の上からＸ枚をめくり、控え室に置く。それらのカードのCX1枚につき、あなたは自分の控え室のキャラを1枚まで選び、手札に戻す。Ｘはあなたの舞台のキャラの持つ色の合計＋1に等しい。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_021.png",
+        "cardNo": "OS14/R14-021",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-021&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_021s.png",
+        "cardNo": "OS14/R14-021S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-021S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-022",
+    "baseNo": "OS14/R14-022",
+    "name": "精一杯のファーストキス アンジェ＆新吾",
+    "kana": "セイイッパイノファーストキス アンジェ＆シンゴ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 0,
+    "cost": 0,
+    "power": 1500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "メイド"
+    ],
+    "text": "【永】【リンク】 ましろ色\n【自】 このカードが手札から登場した時、そのターン中、このカードのパワーを＋3000。\n【自】【CXコンボ】 このカードのバトル相手が【リバース】した時、あなたのCX置場に「『帰る場所』へのお迎え」があるなら、あなたは自分の山札を上から4枚まで見て、〈同OS〉のキャラを1枚まで選んで相手に見せ、手札に加え、残りのカードを控え室に置き、自分のキャラを1枚選び、そのターン中、パワーを＋1500。",
+    "flavor": "アンジェ「んっ…………！？」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_022.png",
+        "cardNo": "OS14/R14-022",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-022&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_022s.png",
+        "cardNo": "OS14/R14-022S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-022S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-023",
+    "baseNo": "OS14/R14-023",
+    "name": "待ち望んだ『その日』 アンジェ",
+    "kana": "マチノゾンダ『ソノヒ』 アンジェ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 0,
+    "cost": 0,
+    "power": 2500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "メイド"
+    ],
+    "text": "【自】 このカードが手札から登場した時、あなたは自分の山札を上から3枚まで見て、『【リンク】 ましろ色』を持つキャラを1枚まで選んで相手に見せ、手札に加え、残りのカードを控え室に置く。手札に加えたなら、あなたは自分の手札を1枚選び、控え室に置く。",
+    "flavor": "新吾「君を、もらうね」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_023.png",
+        "cardNo": "OS14/R14-023",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-023&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_023ofr.png",
+        "cardNo": "OS14/R14-023OFR",
+        "rarity": "OFR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-023OFR&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_023sp.png",
+        "cardNo": "OS14/R14-023SP",
+        "rarity": "SP",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-023SP&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-024",
+    "baseNo": "OS14/R14-024",
+    "name": "怖い映画を観た後は こなみ",
+    "kana": "コワイエイガヲミタアトハ コナミ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 1,
+    "cost": 1,
+    "power": 3000,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "妹"
+    ],
+    "text": "【永】 応援 このカードの前のあなたの〈同OS〉のキャラすべてに、パワーを＋Ｘ。Ｘはそのキャラのレベル×500に等しい。\n【自】 あなたのトリガーアイコンが【トレジャー】のCXがCX置場に置かれた時、あなたは自分の山札を上から2枚まで見て、カードを2枚まで選び、山札の上に好きな順番で置き、残りのカードを控え室に置く。\n【起】［このカードを【レスト】する］ あなたは相手の前列のキャラを1枚選び、そのターン中、パワーを－1000。",
+    "flavor": "こなみ「早く、お布団入ろう？」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_024.png",
+        "cardNo": "OS14/R14-024",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-024&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_024s.png",
+        "cardNo": "OS14/R14-024S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-024S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-025",
+    "baseNo": "OS14/R14-025",
+    "name": "プールでのひととき こなみ",
+    "kana": "プールデノヒトトキ コナミ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 0,
+    "cost": 0,
+    "power": 500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "妹"
+    ],
+    "text": "【自】 このカードが手札から登場した時、あなたは自分の山札の上から3枚を公開し、それらのカードの持つ色の合計が3色以上なら、カードを1枚まで選び、手札に加え、残りのカードを控え室に置く。\n【自】 このカードが手札から登場した時、あなたは自分のクロックの下から1枚と控え室の〈同OS〉のキャラを1枚選び、入れ替えてよい。",
+    "flavor": "いらっしゃい、兄さん",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_025.png",
+        "cardNo": "OS14/R14-025",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-025&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_025s.png",
+        "cardNo": "OS14/R14-025S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-025S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-026",
+    "baseNo": "OS14/R14-026",
+    "name": "似た者同士のふたり アンジェ",
+    "kana": "ニタモノドウシノフタリ アンジェ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 0,
+    "cost": 0,
+    "power": 1000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "メイド"
+    ],
+    "text": "【永】 応援 このカードの前のあなたのキャラすべてに、パワーを＋500し、《料理》を与える。\n【永】 記憶 このカードのマーカーがあり、あなたの思い出置場に「ましろ色シンフォニー」があるなら、他のあなたのカード名に「アンジェ」を含むキャラすべてに、次の能力を与える。『【自】 共鳴 ［手札の「瓜生新吾」を1枚公開する］ あなたのCXフェイズの始めに、コストを払ってよい。そうしたら、そのターン中、このカードのパワーを＋2000。』\n【自】 このカードが手札から登場した時、あなたは自分の控え室の「瓜生新吾」を1枚選び、表向きでこのカードのマーカーにしてよい。",
+    "flavor": "うぅ……い、いいんでしょうかこんな……",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_026.png",
+        "cardNo": "OS14/R14-026",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-026&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_026s.png",
+        "cardNo": "OS14/R14-026S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-026S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-027",
+    "baseNo": "OS14/R14-027",
+    "name": "秘密の終わり こなみ",
+    "kana": "ヒミツノオワリ コナミ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 0,
+    "cost": 0,
+    "power": 1000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "妹"
+    ],
+    "text": "【自】 このカードが手札から登場した時、あなたは自分の山札の上から3枚を、控え室に置いてよい。\n【自】 このカードが【リバース】した時、このカードのバトル相手のレベルが0以下なら、あなたは相手のクロックの上から1枚を、控え室に置いてよい。そうしたら、あなたはそのキャラをクロックにする。",
+    "flavor": "う……",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_027.png",
+        "cardNo": "OS14/R14-027",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-027&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_027s.png",
+        "cardNo": "OS14/R14-027S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-027S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-028",
+    "baseNo": "OS14/R14-028",
+    "name": "『恋人』としての初デート こなみ",
+    "kana": "『コイビト』トシテノハツデート コナミ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 0,
+    "cost": 0,
+    "power": 1500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "妹"
+    ],
+    "text": "【永】 他のあなたのキャラが1枚以下なら、他のあなたのキャラすべてに、パワーを＋1500。\n【自】 このカードが手札から登場した時、相手の前列のキャラが1枚以下なら、あなたは相手の前列のコスト0以下のキャラを1枚選び、山札の下に置いてよい。",
+    "flavor": "兄さんっ",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_028.png",
+        "cardNo": "OS14/R14-028",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-028&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_028s.png",
+        "cardNo": "OS14/R14-028S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-028S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-029",
+    "baseNo": "OS14/R14-029",
+    "name": "佐和田奈緒",
+    "kana": "サワダナオ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 0,
+    "cost": 0,
+    "power": 1500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "先生"
+    ],
+    "text": "【自】 このカードが手札から登場した時、あなたは相手のキャラを1枚まで選び、思い出にし、相手は自分の思い出置場のそのキャラを、舞台の好きな枠に置く。\n【起】［(1) このカードを控え室に置く］ あなたは自分の山札を上から4枚まで見て、〈同OS〉のキャラを1枚まで選んで相手に見せ、手札に加え、残りのカードを控え室に置く。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_029.png",
+        "cardNo": "OS14/R14-029",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-029&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_029s.png",
+        "cardNo": "OS14/R14-029S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-029S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-030",
+    "baseNo": "OS14/R14-030",
+    "name": "秘密の終わり 葵",
+    "kana": "ヒミツノオワリ アオイ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 1,
+    "cost": 0,
+    "power": 1500,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "先生"
+    ],
+    "text": "【自】［手札を2枚控え室に置く］ あなたがこのカードの『助太刀』を使った時、コストを払ってよい。そうしたら、あなたは相手の、レベルが相手のレベルより高いキャラを1枚選び、控え室に置く。\n【起】【カウンター】 助太刀1000 レベル1 ［手札のこのカードを控え室に置く］",
+    "flavor": "二人は兄妹だもの。付き合ったり……\nましてや、さっきみたいなことは、しちゃダメ",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_030.png",
+        "cardNo": "OS14/R14-030",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-030&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_030s.png",
+        "cardNo": "OS14/R14-030S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-030S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-031",
+    "baseNo": "OS14/R14-031",
+    "name": "溢れ出した想い こなみ",
+    "kana": "アフレダシタオモイ コナミ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 1,
+    "cost": 0,
+    "power": 4500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "妹"
+    ],
+    "text": "【自】 あなたのCXがCX置場に置かれた時、そのターン中、このカードのパワーを＋1500。\n【自】【CXコンボ】 このカードのバトル相手が【リバース】した時、あなたのCX置場に「溢れる想い」があり、他のあなたの〈同OS〉のキャラがいるなら、あなたは自分の山札の〈同OS〉のキャラを1枚までサーチし手札に加え、次の相手のターンの終わりまで、このカードは『【自】 アンコール ［(2)］』を得る。",
+    "flavor": "こなみ「怖いの……。わたし、毎日が不安なの……！」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_031.png",
+        "cardNo": "OS14/R14-031",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-031&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_031s.png",
+        "cardNo": "OS14/R14-031S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-031S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-032",
+    "baseNo": "OS14/R14-032",
+    "name": "幼児化 アンジェ",
+    "kana": "ヨウジカ アンジェ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 1,
+    "cost": 0,
+    "power": 5000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "メイド"
+    ],
+    "text": "【自】 このカードのバトル相手が【リバース】した時、あなたはこのカードを思い出にしてよい。そうしたら、次のあなたのドローフェイズの始めに、あなたは自分の思い出置場の「幼児化 アンジェ」を1枚選び、舞台の好きな枠に置く。",
+    "flavor": "あ、あ、あ、ぁ、ぁ……",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_032.png",
+        "cardNo": "OS14/R14-032",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-032&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_032s.png",
+        "cardNo": "OS14/R14-032S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-032S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-033",
+    "baseNo": "OS14/R14-033",
+    "name": "神出鬼没 アンジェ",
+    "kana": "シンシュツキボツ アンジェ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 1,
+    "cost": 1,
+    "power": 3500,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "メイド"
+    ],
+    "text": "【自】［(1) 手札を1枚控え室に置く］ 控え室にこのカードがあり、あなたのレベルが1以上なら、あなたのCXフェイズの始めに、コストを払ってよい。そうしたら、あなたはこのカードを前列の好きな枠に置く。\n【自】 このカードが【リバース】した時、このカードのバトル相手のレベルが相手のレベルより高いなら、あなたは相手のクロックの上から1枚を、控え室に置いてよい。そうしたら、あなたはそのキャラをクロックにし、このカードを山札の下に置く。",
+    "flavor": "いや〜、案の定といえば案の定ですけど、なかなか先行き不安な感じでございますね新吾さんつ",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_033.png",
+        "cardNo": "OS14/R14-033",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-033&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_033s.png",
+        "cardNo": "OS14/R14-033S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-033S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-034",
+    "baseNo": "OS14/R14-034",
+    "name": "肥田爽",
+    "kana": "コエタソウ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 1,
+    "cost": 1,
+    "power": 4000,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと"
+    ],
+    "text": "【永】 あなたのターン中、他のあなたの〈同OS〉のキャラが2枚以上なら、このカードのパワーを＋3500し、このカードは次の2つの能力を得る。『【自】 このカードがアタックした時、このカードの正面のキャラのコストが2以上なら、そのターン中、このカードのパワーを＋4000。』『【自】 このカードのバトル相手が【リバース】した時、あなたは自分の控え室の〈同OS〉のキャラを1枚選び、ストックにしてよい。』",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_034.png",
+        "cardNo": "OS14/R14-034",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-034&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_034s.png",
+        "cardNo": "OS14/R14-034S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-034S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-035",
+    "baseNo": "OS14/R14-035",
+    "name": "お背中、お流しします アンジェ",
+    "kana": "オセナカ、オナガシシマス アンジェ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 1,
+    "cost": 1,
+    "power": 6500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "メイド"
+    ],
+    "text": "【自】［あなたの山札の上から1枚をクロックにする］ このカードが手札から登場した時、コストを払ってよい。そうしたら、相手は自分の控え室のカードすべてを、山札に戻し、その山札をシャッフルする。",
+    "flavor": "アンジェも……旦那様と、やっぱり似てるんです……",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_035.png",
+        "cardNo": "OS14/R14-035",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-035&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_035s.png",
+        "cardNo": "OS14/R14-035S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-035S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-036",
+    "baseNo": "OS14/R14-036",
+    "name": "対局に込められた気持ち こなみ",
+    "kana": "タイキョクニコメラレタキモチ コナミ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 2,
+    "cost": 1,
+    "power": 6500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "妹"
+    ],
+    "text": "【永】 前列の中央の枠にこのカードがいるなら、このカードがアタックする時、あなたはかわりに相手の後列のキャラを1枚選び、このカードはそのキャラを防御キャラとしてフロントアタックしてよい。\n【自】 このカードがフロントアタックされた時、このカードを控え室に置く。",
+    "flavor": "……兄さん\nごめんね。こんな妹で",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_036.png",
+        "cardNo": "OS14/R14-036",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-036&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_036s.png",
+        "cardNo": "OS14/R14-036S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-036S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-037",
+    "baseNo": "OS14/R14-037",
+    "name": "仮初の恋人関係 こなみ",
+    "kana": "カリソメノコイビトカンケイ コナミ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 2,
+    "cost": 1,
+    "power": 6500,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "妹"
+    ],
+    "text": "【自】 このカードが手札から登場した時、あなたの舞台のキャラの持つ色の合計が4色以上なら、あなたは自分の控え室の〈同OS〉のキャラを1枚選び、ストックにしてよい。\n【起】［このカードを控え室に置く］ あなたは相手のキャラを1枚選び、手札に戻す。",
+    "flavor": "悪い妹だよね。兄さんに告白して、振られて、なのに諦めないで、身体を使って迫ってくるんだもの",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_037.png",
+        "cardNo": "OS14/R14-037",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-037&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_037s.png",
+        "cardNo": "OS14/R14-037S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-037S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-038",
+    "baseNo": "OS14/R14-038",
+    "name": "メイド、策に溺れる アンジェ",
+    "kana": "メイド、サクニオボレル アンジェ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "green",
+    "level": 2,
+    "cost": 2,
+    "power": 1500,
+    "soul": 2,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "メイド"
+    ],
+    "text": "【永】 応援 このカードの前のあなたのキャラすべてに、パワーを＋1500。\n【自】 このカードが手札から登場した時、あなたは自分の控え室の〈同OS〉のキャラを1枚まで選び、手札に戻し、相手は自分の控え室のキャラを1枚まで選び、手札に戻す。\n【自】【ターン1】 相手のキャラが、控え室から手札に戻った時、あなたは自分の山札の上から1枚を、ストックにしてよい。",
+    "flavor": "あう……",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_038.png",
+        "cardNo": "OS14/R14-038",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-038&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_038s.png",
+        "cardNo": "OS14/R14-038S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-038S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-039",
+    "baseNo": "OS14/R14-039",
+    "name": "桜舞う通学路",
+    "kana": "サクラマウツウガクロ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CX",
+    "color": "green",
+    "level": null,
+    "cost": null,
+    "power": null,
+    "soul": 0,
+    "trigger": [
+      "treasure"
+    ],
+    "traits": [],
+    "text": "【永】 あなたのキャラすべてに、パワーを＋1000し、ソウルを＋1。\n（【トレジャー】：このカードがトリガーした時、このカードを手札に戻す。あなたの山札の上から1枚を、ストックにしてよい）",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_039.png",
+        "cardNo": "OS14/R14-039",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-039&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_039s.png",
+        "cardNo": "OS14/R14-039S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-039S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-040",
+    "baseNo": "OS14/R14-040",
+    "name": "『帰る場所』へのお迎え",
+    "kana": "『カエルバショ』ヘノオムカエ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CX",
+    "color": "green",
+    "level": null,
+    "cost": null,
+    "power": null,
+    "soul": 0,
+    "trigger": [
+      "treasure"
+    ],
+    "traits": [],
+    "text": "【永】【リンク】 ましろ色\n【永】 あなたのキャラすべてに、パワーを＋1000し、ソウルを＋1。\n（【トレジャー】：このカードがトリガーした時、このカードを手札に戻す。あなたの山札の上から1枚を、ストックにしてよい）",
+    "flavor": "新吾「恋人同士で、主人とメイドに……二人でなっていこう？」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_040.png",
+        "cardNo": "OS14/R14-040",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-040&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_040s.png",
+        "cardNo": "OS14/R14-040S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-040S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-041",
+    "baseNo": "OS14/R14-041",
+    "name": "溢れる想い",
+    "kana": "アフレルオモイ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CX",
+    "color": "green",
+    "level": null,
+    "cost": null,
+    "power": null,
+    "soul": 0,
+    "trigger": [
+      "treasure"
+    ],
+    "traits": [],
+    "text": "【永】 あなたのキャラすべてに、パワーを＋1000し、ソウルを＋1。\n（【トレジャー】：このカードがトリガーした時、このカードを手札に戻す。あなたの山札の上から1枚を、ストックにしてよい）",
+    "flavor": "わたし……わたし、数人さんと出会えて良かった！\n結婚できて、夢のようだった！",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_041.png",
+        "cardNo": "OS14/R14-041",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-041&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_041s.png",
+        "cardNo": "OS14/R14-041S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-041S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-042",
+    "baseNo": "OS14/R14-042",
+    "name": "ふたりで下着選び 紗凪",
+    "kana": "フタリデシタギエラビ サナ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 0,
+    "cost": 0,
+    "power": 1000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【自】［(1) あなたの山札の上から1枚をクロックにする］ このカードが手札から登場した時、コストを払ってよい。そうしたら、あなたは自分の山札のレベル1以下のキャラか「ましろ色シンフォニー」を1枚までサーチし手札に加える。\n【自】 このカードが【リバース】した時、あなたは自分の〈同OS〉のキャラを1枚選び、そのターン中、パワーを＋1500。",
+    "flavor": "あたしの下着姿にドギマギしすぎて、直視できなかったって訳ね〜",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_042.png",
+        "cardNo": "OS14/R14-042",
+        "rarity": "RR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-042&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_042ofr.png",
+        "cardNo": "OS14/R14-042OFR",
+        "rarity": "OFR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-042OFR&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_042sec.png",
+        "cardNo": "OS14/R14-042SEC",
+        "rarity": "SEC",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-042SEC&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-043",
+    "baseNo": "OS14/R14-043",
+    "name": "互いを思い合う気持ち 新吾＆みう",
+    "kana": "タガイヲオモイアウキモチ シンゴ＆ミウ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 1,
+    "cost": 0,
+    "power": 3000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【永】【リンク】 ましろ色\n【永】 あなたのターン中、このカードのパワーを＋3000。\n【自】【CXコンボ】 あなたのCX置場に「愛することに臆病な君に」が置かれた時、前列にこのカードがいて、他のあなたの〈同OS〉のキャラがいるなら、そのターン中、このカードは次の2つの能力を得る。『【自】 このカードがアタックした時、あなたは自分の山札の上から1枚を公開する。そのカードが〈同OS〉のキャラなら手札に加える。』『【自】【ターン1】 このカードの与えたダメージがキャンセルされた時、あなたは自分のクロックの上から1枚を、控え室に置いてよい。』",
+    "flavor": "新吾「俺、絶対にみう先輩を幸せにしますから」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_043.png",
+        "cardNo": "OS14/R14-043",
+        "rarity": "RR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-043&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_043ofr.png",
+        "cardNo": "OS14/R14-043OFR",
+        "rarity": "OFR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-043OFR&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_043ssp.png",
+        "cardNo": "OS14/R14-043SSP",
+        "rarity": "SSP",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-043SSP&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-044",
+    "baseNo": "OS14/R14-044",
+    "name": "ティッシュ配りのバイト みう",
+    "kana": "ティッシュクバリノバイト ミウ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 3,
+    "cost": 2,
+    "power": 7500,
+    "soul": 2,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【永】 経験 あなたのレベル置場に「ティッシュ配りのバイト みう」があるなら、あなたの手札のこのカードのレベルを－1。\n【永】 あなたのキャラすべてが〈同OS〉なら、このカードのパワーを＋2500し、このカードは相手の効果に選ばれない。\n【自】 このカードが手札から登場した時、あなたは自分のクロックの上から1枚を、控え室に置いてよい。",
+    "flavor": "よろしくおねがいしまーす",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_044.png",
+        "cardNo": "OS14/R14-044",
+        "rarity": "RR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-044&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_044ofr.png",
+        "cardNo": "OS14/R14-044OFR",
+        "rarity": "OFR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-044OFR&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_044sec.png",
+        "cardNo": "OS14/R14-044SEC",
+        "rarity": "SEC",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-044SEC&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-045",
+    "baseNo": "OS14/R14-045",
+    "name": "一緒に変わっていける二人 紗凪",
+    "kana": "イッショニカワッテイケルフタリ サナ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 3,
+    "cost": 2,
+    "power": 10500,
+    "soul": 2,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【永】【リンク】 ましろ色\n【自】 このカードが手札から登場した時、あなたは2枚まで引き、自分の手札を2枚選び、控え室に置き、自分の山札の上から1枚までを、ストックにする。\n【自】【CXコンボ】［(1) 手札の〈同OS〉のキャラを1枚控え室に置く］ あなたのアンコールステップの始めに、CX置場に「変わっていく日々を、ふたりで」があり、前列にこのカードがいて、他のあなたの〈同OS〉のキャラがいるなら、コストを払ってよい。そうしたら、相手に3ダメージを与える。",
+    "flavor": "あ、あれ？どうしてあたし、泣いてるんだろ……",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_045.png",
+        "cardNo": "OS14/R14-045",
+        "rarity": "RR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-045&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_045ofr.png",
+        "cardNo": "OS14/R14-045OFR",
+        "rarity": "OFR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-045OFR&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_045ssp.png",
+        "cardNo": "OS14/R14-045SSP",
+        "rarity": "SSP",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-045SSP&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-046",
+    "baseNo": "OS14/R14-046",
+    "name": "ぱんにゃ",
+    "kana": "パンニャ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 0,
+    "cost": 0,
+    "power": 500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "動物"
+    ],
+    "text": "【自】【ターン1】 あなたが【起】を使った時、他のあなたの〈同OS〉のキャラがいるなら、あなたは自分の『【リンク】 ましろ色』を持つキャラを1枚選び、そのターン中、ソウルを＋1。\n【起】［このカードを【レスト】する］ あなたは自分の『【リンク】 ましろ色』を持つキャラを1枚選び、次の相手のターンの終わりまで、パワーを＋1000。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_046.png",
+        "cardNo": "OS14/R14-046",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-046&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_046s.png",
+        "cardNo": "OS14/R14-046S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-046S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-047",
+    "baseNo": "OS14/R14-047",
+    "name": "もう一人のあたし 杏",
+    "kana": "モウヒトリノアタシ アン",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 0,
+    "cost": 0,
+    "power": 500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "マイペース"
+    ],
+    "text": "【永】 このカードは青を得る。他のあなたの前列の中央の枠の〈同OS〉のキャラに、パワーを＋500。\n【起】［このカードを【レスト】する］ このカードのマーカーがないなら、あなたは自分の控え室の「揺れる心 エレオノーラ」を1枚選び、表向きでこのカードのマーカーにする。\n【起】［このカードを【レスト】する］ あなたはこのカードのマーカーの「揺れる心 エレオノーラ」を1枚とこのカードを選び、入れ替える。そうしたら、ターンの終わりに、それらのキャラを入れ替える。",
+    "flavor": "杏「ぅう、エレ……助けて……」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_047.png",
+        "cardNo": "OS14/R14-047",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-047&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_047ofr.png",
+        "cardNo": "OS14/R14-047OFR",
+        "rarity": "OFR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-047OFR&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_047sp.png",
+        "cardNo": "OS14/R14-047SP",
+        "rarity": "SP",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-047SP&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-048",
+    "baseNo": "OS14/R14-048",
+    "name": "失恋の悲しみ 紗凪",
+    "kana": "シツレンノカナシミ サナ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 1,
+    "cost": 0,
+    "power": 1000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【自】 このカードが手札から登場した時、あなたの思い出がないなら、あなたは自分の控え室の、「せめてもの償い みう」と「瓜生新吾」を1枚ずつ別々に選び、思い出にしてよい。\n【自】 このカードが【リバース】した時、このカードのバトル相手のレベルが1以下なら、あなたはそのキャラを【リバース】してよい。\n【自】【CXコンボ】 記憶 このカードのバトル相手が【リバース】した時、あなたのCX置場に「初めての恋、初めての失恋」があり、あなたの思い出が2枚以上なら、あなたは2枚まで引き、自分の手札を1枚選び、控え室に置く。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_048.png",
+        "cardNo": "OS14/R14-048",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-048&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_048s.png",
+        "cardNo": "OS14/R14-048S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-048S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-049",
+    "baseNo": "OS14/R14-049",
+    "name": "予想外のお姫様抱っこ 新吾＆紗凪",
+    "kana": "ヨソウガイノオヒメサマダッコ シンゴ＆サナ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 1,
+    "cost": 0,
+    "power": 3500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【永】 あなたのターン中、他のあなたの〈同OS〉のキャラがいるなら、このカードのパワーを＋3000。\n【自】 加速 ［あなたの山札の上から1枚をクロックにする］ あなたのCXフェイズの始めに、他のあなたのカード名に「新吾」を含むキャラがいるなら、コストを払ってよい。そうしたら、そのターン中、このカードは次の能力を得る。『【自】 このカードのバトル相手が【リバース】した時、あなたは自分の山札を上から4枚まで見て、カードを1枚まで選び、手札に加え、残りのカードを控え室に置く。』",
+    "flavor": "紗凪「ん……しん……ご……？」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_049.png",
+        "cardNo": "OS14/R14-049",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-049&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_049s.png",
+        "cardNo": "OS14/R14-049S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-049S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-050",
+    "baseNo": "OS14/R14-050",
+    "name": "「友達（仮）」改め、「友達」 紗凪",
+    "kana": "「トモダチ（カリ）」アラタメ、「トモダチ」 サナ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 2,
+    "cost": 1,
+    "power": 6500,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【永】 応援 このカードの前のあなたのレベル3以上のキャラすべてに、パワーを＋2000。\n【永】 記憶 このカードのマーカーがあり、あなたの思い出置場に「ましろ色シンフォニー」があるなら、他のあなたのカード名に「紗凪」を含むキャラすべてに、次の能力を与える。『【起】［手札を1枚控え室に置き、このカードを山札の下に置く］ あなたは自分の山札の〈同OS〉のキャラを1枚までサーチし手札に加える。』\n【自】 このカードが手札から登場した時、あなたは自分の控え室の「瓜生新吾」を1枚選び、表向きでこのカードのマーカーにしてよい。",
+    "flavor": "早く、手を出してみ？",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_050.png",
+        "cardNo": "OS14/R14-050",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-050&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_050s.png",
+        "cardNo": "OS14/R14-050S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-050S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-051",
+    "baseNo": "OS14/R14-051",
+    "name": "姉と弟 紗凪＆理央",
+    "kana": "アネトオトウト サナ＆リオ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 0,
+    "cost": 0,
+    "power": 500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【自】 このカードが手札から登場した時、あなたは自分のレベル置場のカードと控え室のカードを1枚ずつ選び、入れ替えてよい。\n【自】 このカードがアタックした時、あなたは自分の〈同OS〉のキャラを1枚選び、そのターン中、パワーを＋1500。",
+    "flavor": "紗凪「あたしがこんな風に理央をおんぶしてあげられるのは、今のうちだけだと思うから……」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_051.png",
+        "cardNo": "OS14/R14-051",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-051&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_051s.png",
+        "cardNo": "OS14/R14-051S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-051S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-052",
+    "baseNo": "OS14/R14-052",
+    "name": "子供扱いされたくない みう",
+    "kana": "コドモアツカイサレタクナイ ミウ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 0,
+    "cost": 0,
+    "power": 500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【自】［このカードをクロックにする］ このカードがフロントアタックされた時、コストを払ってよい。そうしたら、あなたは自分の手札の「飛び蹴り 紗凪」を1枚まで選び、このカードがいた枠に防御キャラとして置く。\n【起】 集中 ［(1)］ あなたは自分の山札の上から4枚をめくり、控え室に置く。それらのカードのCX1枚につき、次の行動を行う。『あなたは自分の山札を上から3枚まで見て、カードを1枚まで選び、手札に加え、残りのカードを控え室に置き、自分の手札を1枚選び、控え室に置く。』",
+    "flavor": "う〜……なんかわたし、すっかり子供扱いされてない？",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_052.png",
+        "cardNo": "OS14/R14-052",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-052&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_052s.png",
+        "cardNo": "OS14/R14-052S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-052S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-053",
+    "baseNo": "OS14/R14-053",
+    "name": "がんばりすぎてしまう人 みう",
+    "kana": "ガンバリスギテシマウヒト ミウ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 0,
+    "cost": 0,
+    "power": 1000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【永】 相手のキャラすべてに、『【自】 アンコール ［(2)］』を与える。\n【自】 このカードが手札から登場した時、次の行動を3回行う。『あなたは自分の山札の上から1枚を控え室に置く。そのカードがCXなら、あなたは相手のレベル0以下のキャラを1枚選び、山札の下に置いてよい。』",
+    "flavor": "でも……迷惑いっぱいかけちゃったから……",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_053.png",
+        "cardNo": "OS14/R14-053",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-053&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_053s.png",
+        "cardNo": "OS14/R14-053S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-053S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-054",
+    "baseNo": "OS14/R14-054",
+    "name": "面倒見のいい先輩 みう",
+    "kana": "メンドウミノイイセンパイ ミウ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 0,
+    "cost": 0,
+    "power": 1000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【永】 記憶 このカードのマーカーがあり、あなたの思い出置場に「ましろ色シンフォニー」があるなら、他のあなたのカード名に「みう」を含むキャラすべてに、次の能力を与える。『【永】 このカードは相手の効果に選ばれない。』\n【自】 このカードが手札から登場した時、あなたは自分の控え室の「瓜生新吾」を1枚選び、表向きでこのカードのマーカーにしてよい。\n【起】［このカードを【レスト】する］ あなたは自分の〈同OS〉のキャラを1枚選び、そのターン中、パワーを＋2000。",
+    "flavor": "ほらほら、痛くない痛くない。だいじょぶだよー",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_054.png",
+        "cardNo": "OS14/R14-054",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-054&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_054s.png",
+        "cardNo": "OS14/R14-054S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-054S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-055",
+    "baseNo": "OS14/R14-055",
+    "name": "茶目っ気たっぷりな先輩 杏",
+    "kana": "チャメッケタップリナセンパイ アン",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 0,
+    "cost": 0,
+    "power": 1000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "マイペース"
+    ],
+    "text": "【自】［(1) あなたの【スタンド】している〈同OS〉のキャラを2枚【レスト】する］ このカードが手札から登場した時、コストを払ってよい。そうしたら、あなたは1枚引く。",
+    "flavor": "でも、ほんとに今日はありがとう。助かっちゃった。\nお礼のばんつは脱ぎたてがいい？",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_055.png",
+        "cardNo": "OS14/R14-055",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-055&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_055s.png",
+        "cardNo": "OS14/R14-055S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-055S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-056",
+    "baseNo": "OS14/R14-056",
+    "name": "差し出されるチョコと想い 紗凪",
+    "kana": "サシダサレルチョコトオモイ サナ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 1,
+    "cost": 0,
+    "power": 2500,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【自】 このカードが手札から登場した時、そのターン中、このカードのパワーを＋3000。\n【自】 このカードがアタックした時、このカードの正面のキャラのレベルが2なら、そのターン中、このカードのパワーを＋6000。",
+    "flavor": "こ、これっ",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_056.png",
+        "cardNo": "OS14/R14-056",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-056&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_056s.png",
+        "cardNo": "OS14/R14-056S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-056S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-057",
+    "baseNo": "OS14/R14-057",
+    "name": "自称『真影の暗殺者』 花子",
+    "kana": "ジショウ『ポートレートアサシン』 ハナコ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 1,
+    "cost": 0,
+    "power": 4500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "新聞"
+    ],
+    "text": "【自】 このカードが手札から登場した時、そのターン中、このカードのパワーを＋Ｘ。Ｘはあなたの〈同OS〉のキャラの枚数×500に等しい。\n【自】［手札を1枚控え室に置く］ このカードが手札から登場した時、コストを払ってよい。そうしたら、あなたは自分の控え室の「恋がさくころ桜どき」を1枚選び、手札に戻す。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_057.png",
+        "cardNo": "OS14/R14-057",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-057&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_057s.png",
+        "cardNo": "OS14/R14-057S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-057S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-058",
+    "baseNo": "OS14/R14-058",
+    "name": "せめてもの償い みう",
+    "kana": "セメテモノツグナイ ミウ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 1,
+    "cost": 0,
+    "power": 5000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【自】［他のあなたの【スタンド】している〈同OS〉のキャラを1枚【レスト】する］ このカードが手札から登場したターン中、このカードのバトル相手が【リバース】した時、コストを払ってよい。そうしたら、あなたは自分の山札の上から1枚を、ストックにする。",
+    "flavor": "……わたしたちのせいだから",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_058.png",
+        "cardNo": "OS14/R14-058",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-058&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_058s.png",
+        "cardNo": "OS14/R14-058S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-058S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-059",
+    "baseNo": "OS14/R14-059",
+    "name": "中庭の光景 みう",
+    "kana": "ナカニワノコウケイ ミウ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 1,
+    "cost": 0,
+    "power": 5000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【自】［他のあなたの舞台の「ぱんにゃ」を1枚山札の下に置く］ このカードが手札から登場した時、コストを払ってよい。そうしたら、あなたは1枚引く。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_059.png",
+        "cardNo": "OS14/R14-059",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-059&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_059s.png",
+        "cardNo": "OS14/R14-059S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-059S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-060",
+    "baseNo": "OS14/R14-060",
+    "name": "乾理央",
+    "kana": "イヌイリオ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 1,
+    "cost": 1,
+    "power": 3500,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "弟"
+    ],
+    "text": "【永】 他のあなたのカード名に「紗凪」を含むキャラすべてに、ソウルを＋1。\n【自】［手札の〈同OS〉のキャラを1枚控え室に置く］ このカードが手札から登場した時、コストを払ってよい。そうしたら、あなたは自分の山札の「瓜生新吾」を1枚までサーチし手札に加える。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_060.png",
+        "cardNo": "OS14/R14-060",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-060&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_060s.png",
+        "cardNo": "OS14/R14-060S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-060S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-061",
+    "baseNo": "OS14/R14-061",
+    "name": "天羽結子",
+    "kana": "アマハユイコ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 1,
+    "cost": 1,
+    "power": 4000,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと"
+    ],
+    "text": "【永】 応援 このカードの前のあなたのカード名に「みう」を含むキャラすべてに、パワーを＋1000し、《上手いキスの仕方》を与える。\n【起】［このカードを【レスト】する］ あなたは自分の山札を上から2枚まで見て、山札の上に好きな順番で置く。",
+    "flavor": "そんなに怖い顔をしてたら、彼氏ができないわよー？",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_061.png",
+        "cardNo": "OS14/R14-061",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-061&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_061s.png",
+        "cardNo": "OS14/R14-061S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-061S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-062",
+    "baseNo": "OS14/R14-062",
+    "name": "飛び蹴り 紗凪",
+    "kana": "トビゲリ サナ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 1,
+    "cost": 1,
+    "power": 5500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【永】 あなたのキャラすべてが〈同OS〉なら、このカードのパワーを＋1500し、このカードは『【自】 アンコール ［手札のキャラを1枚控え室に置く］』を得る。\n【自】［このカードを控え室に置く］ 他のあなたカード名に「みう」を含むキャラがフロントアタックされた時、コストを払ってよい。そうしたら、あなたは自分のバトル中のキャラを1枚選び、そのターン中、パワーを＋2500。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_062.png",
+        "cardNo": "OS14/R14-062",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-062&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_062s.png",
+        "cardNo": "OS14/R14-062S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-062S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-063",
+    "baseNo": "OS14/R14-063",
+    "name": "母に向ける対抗心 みう",
+    "kana": "ハハニムケルタイコウシン ミウ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 2,
+    "cost": 1,
+    "power": 2500,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【自】［手札を1枚控え室に置く］ あなたがこのカードの『助太刀』を使った時、コストを払ってよい。そうしたら、あなたは相手の控え室のカードを2枚まで選び、山札に戻し、相手はその山札をシャッフルする。\n【起】【カウンター】 助太刀2500 レベル2 ［(1) 手札のこのカードを控え室に置く］",
+    "flavor": "……いいもん",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_063.png",
+        "cardNo": "OS14/R14-063",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-063&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_063s.png",
+        "cardNo": "OS14/R14-063S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-063S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-064",
+    "baseNo": "OS14/R14-064",
+    "name": "手が温まるまで罰ゲーム 紗凪",
+    "kana": "テガアタタマルマデバツゲーム サナ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 2,
+    "cost": 1,
+    "power": 4500,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【永】 あなたのCX置場にトリガーアイコンが【カムバック】のCXがあるなら、他のあなたのすべての領域の「一緒に変わっていける二人 紗凪」のトリガーアイコンに【カムバック】を与える。\n【永】 応援 このカードの前のあなたのキャラすべてに、パワーを＋Ｘ。Ｘはそのキャラのレベル×500に等しい。",
+    "flavor": "ざまぁみろ。あたしみたいなのに手を握られて屈辱だろ",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_064.png",
+        "cardNo": "OS14/R14-064",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-064&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_064s.png",
+        "cardNo": "OS14/R14-064S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-064S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-065",
+    "baseNo": "OS14/R14-065",
+    "name": "思いがけぬ初対面 杏",
+    "kana": "オモイガケヌショタイメン アン",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 2,
+    "cost": 1,
+    "power": 5000,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "マイペース"
+    ],
+    "text": "【自】 このカードがアタックした時、あなたは0か1か2を宣言する。そのターン中、このカードのソウルを＋Ｘ。Ｘはあなたの宣言した数に等しい。\n【自】 このカードが【リバース】した時、このカードのバトル相手のレベルが相手のレベルより高いなら、あなたはそのキャラを【リバース】してよい。",
+    "flavor": "……見かけによらず強引なんだ、キミって",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_065.png",
+        "cardNo": "OS14/R14-065",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-065&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_065s.png",
+        "cardNo": "OS14/R14-065S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-065S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-066",
+    "baseNo": "OS14/R14-066",
+    "name": "胸に抱えたコンプレックス 紗凪",
+    "kana": "ムネニカカエタコンプレックス サナ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 2,
+    "cost": 1,
+    "power": 7000,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【永】 他のあなたのカード名に「理央」を含むキャラがいるなら、このカードは《男装》を得る。\n【自】 このカードがアタックした時、そのターン中、このカードのパワーを＋Ｘ。Ｘは他のあなたの〈同OS〉のキャラの枚数×1000に等しい。\n【自】 アンコール ［手札の〈同OS〉のキャラを1枚控え室に置く］",
+    "flavor": "あたしも一度でいいから、\nああいうヒラヒラ〜っとしたの着てみたいなぁ",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_066.png",
+        "cardNo": "OS14/R14-066",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-066&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_066s.png",
+        "cardNo": "OS14/R14-066S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-066S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-067",
+    "baseNo": "OS14/R14-067",
+    "name": "恋をする条件 杏",
+    "kana": "コイヲスルジョウケン アン",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 2,
+    "cost": 1,
+    "power": 7500,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "マイペース"
+    ],
+    "text": "【永】 あなたの舞台のキャラの持つ色の合計が4色以上なら、このカードのパワーを＋1500。\n【自】【CXコンボ】 このカードのバトル相手が【リバース】した時、あなたのCX置場に「幸せも愛も、二人分」があるなら、あなたは自分の山札を上から4枚まで見て、〈同OS〉のキャラを2枚まで選んで相手に見せ、手札に加え、残りのカードを控え室に置き、自分のキャラを1枚選び、そのターン中、パワーを＋1000。",
+    "flavor": "あの……ね\n一日でも長く、側にいてほしいの",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_067.png",
+        "cardNo": "OS14/R14-067",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-067&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_067s.png",
+        "cardNo": "OS14/R14-067S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-067S&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_p05ex.png",
+        "cardNo": "OS14/R14-P05EX",
+        "rarity": "PR+",
+        "expansion": "PR",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-P05EX&expansion=PR"
+      }
+    ],
+    "expansions": [
+      "R14",
+      "PR"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-068",
+    "baseNo": "OS14/R14-068",
+    "name": "TOP3独占 紗凪",
+    "kana": "トップスリードクセン サナ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 3,
+    "cost": 2,
+    "power": 10000,
+    "soul": 2,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【自】 このカードが手札から登場した時、あなたは相手に1ダメージを与えてよい。\n【永】 あなたは自分のクロックフェイズに、手札をクロック置場に置いてカードを引くことができない。\n【起】［(1)］ あなたは相手の前列のキャラを1枚選び、そのターン中、パワーを－1000。",
+    "flavor": "愛理「第３位\nすぐ暴力をふるう女\n第２位\n料理のできない女の子\n……第1位、言葉遣いの悪い女」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_068.png",
+        "cardNo": "OS14/R14-068",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-068&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_068s.png",
+        "cardNo": "OS14/R14-068S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-068S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-069",
+    "baseNo": "OS14/R14-069",
+    "name": "恋がさくころ桜どき",
+    "kana": "コイガサクコロサクラドキ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "EV",
+    "color": "red",
+    "level": 2,
+    "cost": 1,
+    "power": null,
+    "soul": 0,
+    "trigger": [],
+    "traits": [],
+    "text": "このカードは、あなたの〈同OS〉のキャラがいないなら、手札からプレイできない。\nこのカードを思い出にする。あなたはＸ枚まで引く。Ｘはあなたの思い出置場の「恋がさくころ桜どき」の枚数に等しい。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_069.png",
+        "cardNo": "OS14/R14-069",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-069&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_069s.png",
+        "cardNo": "OS14/R14-069S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-069S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-070",
+    "baseNo": "OS14/R14-070",
+    "name": "愛することに臆病な君に",
+    "kana": "アイスルコトニオクビョウナキミニ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CX",
+    "color": "red",
+    "level": null,
+    "cost": null,
+    "power": null,
+    "soul": 0,
+    "trigger": [
+      "salvage"
+    ],
+    "traits": [],
+    "text": "【永】【リンク】 ましろ色\n【永】 あなたのキャラすべてに、パワーを＋1000し、ソウルを＋1。\n（【カムバック】：このカードがトリガーした時、あなたの控え室のキャラを1枚選び、手札に戻してよい）",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_070.png",
+        "cardNo": "OS14/R14-070",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-070&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_070s.png",
+        "cardNo": "OS14/R14-070S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-070S&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_p01s.png",
+        "cardNo": "OS14/R14-P01S",
+        "rarity": "PR",
+        "expansion": "PR",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-P01S&expansion=PR"
+      }
+    ],
+    "expansions": [
+      "R14",
+      "PR"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-071",
+    "baseNo": "OS14/R14-071",
+    "name": "変わっていく日々を、ふたりで",
+    "kana": "カワッテイクヒビヲ、フタリデ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CX",
+    "color": "red",
+    "level": null,
+    "cost": null,
+    "power": null,
+    "soul": 0,
+    "trigger": [
+      "salvage"
+    ],
+    "traits": [],
+    "text": "【永】【リンク】 ましろ色\n【永】 あなたのキャラすべてに、パワーを＋1000し、ソウルを＋1。\n（【カムバック】：このカードがトリガーした時、あなたの控え室のキャラを1枚選び、手札に戻してよい）",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_071.png",
+        "cardNo": "OS14/R14-071",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-071&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_071s.png",
+        "cardNo": "OS14/R14-071S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-071S&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_p02s.png",
+        "cardNo": "OS14/R14-P02S",
+        "rarity": "PR",
+        "expansion": "PR",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-P02S&expansion=PR"
+      }
+    ],
+    "expansions": [
+      "R14",
+      "PR"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-072",
+    "baseNo": "OS14/R14-072",
+    "name": "初めての恋、初めての失恋",
+    "kana": "ハジメテノコイ、ハジメテノシツレン",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CX",
+    "color": "red",
+    "level": null,
+    "cost": null,
+    "power": null,
+    "soul": 0,
+    "trigger": [
+      "salvage"
+    ],
+    "traits": [],
+    "text": "【永】 あなたのキャラすべてに、パワーを＋1000し、ソウルを＋1。\n（【カムバック】：このカードがトリガーした時、あなたの控え室のキャラを1枚選び、手札に戻してよい）",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_072.png",
+        "cardNo": "OS14/R14-072",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-072&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_072s.png",
+        "cardNo": "OS14/R14-072S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-072S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-073",
+    "baseNo": "OS14/R14-073",
+    "name": "幸せも愛も、二人分",
+    "kana": "シアワセモアイモ、フタリブン",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CX",
+    "color": "red",
+    "level": null,
+    "cost": null,
+    "power": null,
+    "soul": 0,
+    "trigger": [
+      "soul",
+      "soul"
+    ],
+    "traits": [],
+    "text": "【自】 このカードが手札からCX置場に置かれた時、あなたは自分の控え室のレベル1以下のキャラを1枚まで選び、ストックにし、自分のキャラすべてに、そのターン中、ソウルを＋1。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_073.png",
+        "cardNo": "OS14/R14-073",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-073&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_073s.png",
+        "cardNo": "OS14/R14-073S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-073S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-074",
+    "baseNo": "OS14/R14-074",
+    "name": "寒い冬は体を寄せ合う 桜乃",
+    "kana": "サムイフユハカラダヲヨセアウ サクノ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 0,
+    "cost": 0,
+    "power": 500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "妹"
+    ],
+    "text": "【自】【ターン1】 他のあなたのキャラが【リバース】した時、他のあなたの〈同OS〉のキャラが2枚以上なら、あなたは1枚引いてよい。そうしたら、あなたは自分の手札を1枚選び、控え室に置く。\n【起】 集中 ［(1) このカードを【レスト】する］ あなたは自分の山札の上から4枚をめくり、控え室に置く。それらのカードのCX1枚につき、あなたは自分の控え室のキャラを1枚まで選び、手札に戻す。",
+    "flavor": "桜乃「空気清浄機兼、あったか布団。その上、妹で恋人はお買い得」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_074.png",
+        "cardNo": "OS14/R14-074",
+        "rarity": "RR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-074&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_074ofr.png",
+        "cardNo": "OS14/R14-074OFR",
+        "rarity": "OFR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-074OFR&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_074sp.png",
+        "cardNo": "OS14/R14-074SP",
+        "rarity": "SP",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-074SP&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-075",
+    "baseNo": "OS14/R14-075",
+    "name": "兄妹から恋人へ 桜乃",
+    "kana": "キョウダイカラコイビトヘ サクノ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 3,
+    "cost": 2,
+    "power": 10500,
+    "soul": 2,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "妹"
+    ],
+    "text": "【永】【リンク】 ましろ色\n【自】【ターン1】 このカードが手札から登場したターン中、このカードのバトル相手が【リバース】した時、あなたは自分の山札の上から1枚を、控え室に置く。そのカードのトリガーアイコンに【ソウル】があるなら、このカードを【スタンド】する。\n【自】【CXコンボ】 このカードがアタックした時、CX置場に「まだ色の決まってない二人」があり、他のあなたの〈同OS〉のキャラがいるなら、次の2つの効果のうちあなたが選んだ1つを行う。『相手に1ダメージを与える。』『このターンで4回目のアタック中なら、相手に2ダメージを与える。』",
+    "flavor": "どうして、嘘なんて……言うの？",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_075.png",
+        "cardNo": "OS14/R14-075",
+        "rarity": "RR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-075&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_075ofr.png",
+        "cardNo": "OS14/R14-075OFR",
+        "rarity": "OFR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-075OFR&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_075ssp.png",
+        "cardNo": "OS14/R14-075SSP",
+        "rarity": "SSP",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-075SSP&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-076",
+    "baseNo": "OS14/R14-076",
+    "name": "瓜生新吾",
+    "kana": "ウリュウシンゴ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 0,
+    "cost": 0,
+    "power": 500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと"
+    ],
+    "text": "【自】 このカードが手札から登場した時、あなたは自分のストックを見て「兄妹から恋人へ 桜乃」を4枚まで選んで相手に見せ、手札に戻し、残りのカードをストック置場に好きな順番で置き、あなたは自分の手札をあなたの手札に加えた「兄妹から恋人へ 桜乃」と同じ枚数選び、ストック置場に好きな順番で置く。\n【自】 あなたのCXフェイズの始めに、あなたは自分の〈同OS〉のキャラを1枚選び、そのターン中、パワーを＋1000。\n【起】［手札を1枚控え室に置き、このカードを控え室に置く］ あなたは自分の手札の自分のレベル以下のレベルの〈同OS〉のキャラを1枚まで選び、このカードがいた枠に置く。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_076.png",
+        "cardNo": "OS14/R14-076",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-076&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_076s.png",
+        "cardNo": "OS14/R14-076S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-076S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-077",
+    "baseNo": "OS14/R14-077",
+    "name": "近づく終わり ティナ",
+    "kana": "チカヅクオワリ ティナ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 0,
+    "cost": 0,
+    "power": 1500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "死神"
+    ],
+    "text": "【永】 他のあなたの〈同OS〉のキャラすべてに、パワーを＋500。\n【自】【CXコンボ】［あなたのCX置場の「さいごのわがまま」を1枚控え室に置き、このカードを控え室に置く］ あなたのアンコールステップの始めに、他のあなたの〈同OS〉のキャラがいるなら、コストを払ってよい。そうしたら、あなたは自分の控え室の〈同OS〉のキャラを1枚選び、手札に戻し、自分の控え室の「全てのはじまりの場所で ティナ」を1枚まで選び、思い出にし、次のあなたのドローフェイズの始めに、あなたは自分の思い出置場の「全てのはじまりの場所で ティナ」を1枚選び、舞台の好きな枠に置く。",
+    "flavor": "ティナ「すぅ……すぅ……」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_077.png",
+        "cardNo": "OS14/R14-077",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-077&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_077s.png",
+        "cardNo": "OS14/R14-077S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-077S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-078",
+    "baseNo": "OS14/R14-078",
+    "name": "ぱんつから広がる世界 桜乃",
+    "kana": "パンツカラヒロガルセカイ サクノ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 0,
+    "cost": 0,
+    "power": 2000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "妹"
+    ],
+    "text": "【自】［あなたの山札の上から1枚をクロックにし、手札を1枚控え室に置く］ このカードが手札から登場した時、コストを払ってよい。そうしたら、あなたは自分の山札の『【リンク】 ましろ色』を持つCXを1枚までサーチし手札に加え、自分のキャラを1枚選び、そのターン中、パワーを＋1000。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_078.png",
+        "cardNo": "OS14/R14-078",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-078&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_078s.png",
+        "cardNo": "OS14/R14-078S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-078S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-079",
+    "baseNo": "OS14/R14-079",
+    "name": "学食のウェイトレスバイト 夕莉",
+    "kana": "ガクショクノウェイトレスバイト ユウリ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 1,
+    "cost": 0,
+    "power": 4500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "真面目"
+    ],
+    "text": "【自】 このカードが手札から登場した時、あなたは自分の山札を上からＸ枚まで見て、レベル1以上のカードを1枚まで選んで相手に見せ、手札に加え、残りのカードを控え室に置く。手札に加えたなら、あなたは自分の手札を1枚選び、控え室に置く。Ｘはあなたの舞台のキャラの持つ色の合計に等しい。",
+    "flavor": "いらっしゃいませ。メニューお持ちしました",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_079.png",
+        "cardNo": "OS14/R14-079",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-079&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_079ofr.png",
+        "cardNo": "OS14/R14-079OFR",
+        "rarity": "OFR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-079OFR&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_079sp.png",
+        "cardNo": "OS14/R14-079SP",
+        "rarity": "SP",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-079SP&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-080",
+    "baseNo": "OS14/R14-080",
+    "name": "家庭的な妹 桜乃",
+    "kana": "カテイテキナイモウト サクノ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 2,
+    "cost": 1,
+    "power": 4500,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "妹"
+    ],
+    "text": "【永】 このカードは、色条件を満たさずに手札からプレイできる。\n【自】［手札の「家庭的な妹 桜乃」を1枚控え室に置く］ このカードが手札から登場した時、コストを払ってよい。そうしたら、相手は自分のストックすべてを、山札に戻し、その山札をシャッフルし、自分の山札の上から同じ枚数をストックにする。\n【自】【クロック】 アラーム このカードがクロックの1番上にあり、あなたの〈同OS〉のキャラが4枚以上なら、あなたのCXフェイズの始めに、あなたは自分の山札の上から1枚を、ストックにしてよい。",
+    "flavor": "おはよう",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_080.png",
+        "cardNo": "OS14/R14-080",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-080&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_080s.png",
+        "cardNo": "OS14/R14-080S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-080S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-081",
+    "baseNo": "OS14/R14-081",
+    "name": "恋を叶えるために ティナ",
+    "kana": "コイヲカナエルタメニ ティナ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 3,
+    "cost": 2,
+    "power": 7000,
+    "soul": 2,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "死神"
+    ],
+    "text": "【永】 あなたの舞台のキャラの持つ色の合計が4色以上なら、あなたの手札のこのカードのレベルを－1。\n【永】 他のあなたのキャラが3枚以上なら、このカードのパワーを＋3500し、このカードは『【自】 アンコール ［手札のキャラを1枚控え室に置く］』を得る。\n【自】 このカードが手札から登場した時、あなたは自分のクロックの上から1枚を、控え室に置いてよい。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_081.png",
+        "cardNo": "OS14/R14-081",
+        "rarity": "R",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-081&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_081s.png",
+        "cardNo": "OS14/R14-081S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-081S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-082",
+    "baseNo": "OS14/R14-082",
+    "name": "椋梨隼太",
+    "kana": "ムクナシハヤタ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 0,
+    "cost": 0,
+    "power": 500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと"
+    ],
+    "text": "【自】 絆／「瓜生新吾」 ［あなたの山札の上から1枚をクロックにする］\n【起】 集中 ［(1) あなたのキャラを2枚【レスト】する］ あなたは自分の山札の上から4枚をめくり、控え室に置く。それらのカードのCX1枚につき、あなたは自分の控え室のキャラを1枚まで選び、手札に戻す。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_082.png",
+        "cardNo": "OS14/R14-082",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-082&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_082s.png",
+        "cardNo": "OS14/R14-082S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-082S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-083",
+    "baseNo": "OS14/R14-083",
+    "name": "あの日の迷子は 桜乃",
+    "kana": "アノヒノマイゴハ サクノ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 0,
+    "cost": 0,
+    "power": 1500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "妹"
+    ],
+    "text": "【永】 他のあなたの〈同OS〉のキャラすべてに、パワーを＋500。\n【永】 記憶 このカードのマーカーがあり、あなたの思い出置場に「ましろ色シンフォニー」があるなら、あなたのカード名に「桜乃」を含むキャラは、色条件を満たさずに手札からプレイできる。\n【自】 このカードが手札から登場した時、あなたは自分の控え室の「瓜生新吾」を1枚選び、表向きでこのカードのマーカーにしてよい。",
+    "flavor": "また……見つけてもらったね",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_083.png",
+        "cardNo": "OS14/R14-083",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-083&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_083s.png",
+        "cardNo": "OS14/R14-083S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-083S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-084",
+    "baseNo": "OS14/R14-084",
+    "name": "三人一緒の通学路 夕莉",
+    "kana": "サンニンイッショノツウガクロ ユウリ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 0,
+    "cost": 0,
+    "power": 2500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "真面目"
+    ],
+    "text": "【自】［(1) 手札のCXを1枚控え室に置く］ このカードが手札から登場した時、コストを払ってよい。そうしたら、あなたは自分の控え室のCXを1枚選び、手札に戻す。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_084.png",
+        "cardNo": "OS14/R14-084",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-084&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_084s.png",
+        "cardNo": "OS14/R14-084S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-084S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-085",
+    "baseNo": "OS14/R14-085",
+    "name": "かまってほしい ティナ",
+    "kana": "カマッテホシイ ティナ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 0,
+    "cost": 0,
+    "power": 4000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "死神"
+    ],
+    "text": "【永】 あなたはイベントと『助太刀』を手札からプレイできない。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_085.png",
+        "cardNo": "OS14/R14-085",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-085&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_085s.png",
+        "cardNo": "OS14/R14-085S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-085S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-086",
+    "baseNo": "OS14/R14-086",
+    "name": "妹の夜ばい 桜乃",
+    "kana": "イモウトノヨバイ サクノ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 1,
+    "cost": 0,
+    "power": 2000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "妹"
+    ],
+    "text": "【自】 このカードが手札から登場した時、あなたは相手のキャラを1枚選び、次の相手のターンの終わりまで、次の能力を与える。『【永】 このカードは他の枠に動かせない。』\n【自】 このカードが【リバース】した時、このカードのバトル相手のコストが0以下なら、あなたはそのキャラを山札の下に置いてよい。",
+    "flavor": "お兄ちゃんに夜ばいにきたの",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_086.png",
+        "cardNo": "OS14/R14-086",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-086&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_086s.png",
+        "cardNo": "OS14/R14-086S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-086S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-087",
+    "baseNo": "OS14/R14-087",
+    "name": "別れの言葉 夕莉",
+    "kana": "ワカレノコトバ ユウリ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 1,
+    "cost": 0,
+    "power": 2000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "真面目"
+    ],
+    "text": "【自】 このカードが手札から登場した時、そのターン中、このカードのパワーを＋4500。\n【自】［他のあなたの舞台の「浅葉悠真」を1枚控え室に置く］ このカードがアタックした時、コストを払ってよい。そうしたら、あなたは自分の山札の上から1枚を公開する。そのカードが〈同OS〉のキャラなら手札に加える。あなたのアンコールステップの始めに、あなたは自分の控え室の「浅葉悠真」を1枚まで選び、手札に戻す。",
+    "flavor": "悠真くんにね、大事な話があるの",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_087.png",
+        "cardNo": "OS14/R14-087",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-087&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_087s.png",
+        "cardNo": "OS14/R14-087S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-087S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-088",
+    "baseNo": "OS14/R14-088",
+    "name": "心に秘めた葛藤 桜乃",
+    "kana": "ココロニヒメタカットウ サクノ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 1,
+    "cost": 0,
+    "power": 2500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "嘘"
+    ],
+    "text": "【自】 このカードが手札から登場した時、そのターン中、このカードのパワーを＋Ｘ。Ｘはあなたの〈同OS〉のキャラの枚数×1000に等しい。\n【自】［手札のCXを1枚控え室に置く］ 他のあなたのキャラがフロントアタックされた時、コストを払ってよい。そうしたら、そのターン中、このカードは《嘘》をすべて失い、あなたは自分のバトル中のキャラを1枚選び、そのターン中、パワーを＋3000。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_088.png",
+        "cardNo": "OS14/R14-088",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-088&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_088s.png",
+        "cardNo": "OS14/R14-088S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-088S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-089",
+    "baseNo": "OS14/R14-089",
+    "name": "コタロー",
+    "kana": "コタロー",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 1,
+    "cost": 0,
+    "power": 3000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "ぬいぐるみ"
+    ],
+    "text": "【自】 このカードが手札から登場した時、あなたは他の自分のカード名に「ティナ」を含むキャラを1枚選び、次の相手のターンの終わりまで、パワーを＋1500し、『【自】 アンコール ［手札のキャラを1枚控え室に置く］』を与える。\n【自】 チェンジ ［(1) 手札の〈同OS〉のキャラを2枚控え室に置き、このカードを手札に戻す］ あなたのCXフェイズの始めに、コストを払ってよい。そうしたら、あなたは自分の控え室の「コタロー（真の姿）」を1枚選び、このカードがいた枠に置く",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_089.png",
+        "cardNo": "OS14/R14-089",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-089&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_089s.png",
+        "cardNo": "OS14/R14-089S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-089S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-090",
+    "baseNo": "OS14/R14-090",
+    "name": "全てのはじまりの場所で ティナ",
+    "kana": "スベテノハジマリノバショデ ティナ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 1,
+    "cost": 0,
+    "power": 5000,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "死神"
+    ],
+    "text": "【自】【CXコンボ】 あなたのCX置場に「さいごのわがまま」が置かれた時、前列にこのカードがいて、他のあなたの〈同OS〉のキャラがいるなら、そのターン中、このカードは次の2つの能力のうちあなたが選んだ1つを得る。『【自】 このカードがアタックした時、あなたは自分の山札の上から1枚を、ストックにしてよい。』『【自】 このカードのバトル相手が【リバース】した時、あなたは自分の控え室のキャラを1枚選び、手札に戻してよい。』",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_090.png",
+        "cardNo": "OS14/R14-090",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-090&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_090ofr.png",
+        "cardNo": "OS14/R14-090OFR",
+        "rarity": "OFR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-090OFR&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_090sp.png",
+        "cardNo": "OS14/R14-090SP",
+        "rarity": "SP",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-090SP&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-091",
+    "baseNo": "OS14/R14-091",
+    "name": "抑えきれない感情 桜乃",
+    "kana": "オサエキレナイカンジョウ サクノ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 1,
+    "cost": 1,
+    "power": 1000,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "妹"
+    ],
+    "text": "【自】 あなたがこのカードの『助太刀』を使った時、あなたのキャラすべてが〈同OS〉なら、あなたは自分の山札の上から1枚を、ストックにしてよい。\n【起】【カウンター】 助太刀2000 レベル1 ［(1) 手札のこのカードを控え室に置く］",
+    "flavor": "キスって……あまく、ないね",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_091.png",
+        "cardNo": "OS14/R14-091",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-091&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_091s.png",
+        "cardNo": "OS14/R14-091S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-091S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-092",
+    "baseNo": "OS14/R14-092",
+    "name": "手錠で急接近 夕莉",
+    "kana": "テジョウデキュウセッキン ユウリ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 2,
+    "cost": 1,
+    "power": 2500,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "真面目"
+    ],
+    "text": "【永】 このカードのマーカーがあるなら、このカードのパワーを＋8000し、ソウルを＋1し、このカードのカード名は「手錠で急接近 夕莉＆悠真」としても扱う。\n【自】 このカードが手札から登場した時、あなたは自分の控え室の「浅葉悠真」を1枚選び、表向きでこのカードのマーカーにしてよい。",
+    "flavor": "あの、浅葉くん。そんなに見つめられると、恥ずかしいんですけど……",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_092.png",
+        "cardNo": "OS14/R14-092",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-092&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_092s.png",
+        "cardNo": "OS14/R14-092S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-092S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-093",
+    "baseNo": "OS14/R14-093",
+    "name": "揺れる心 エレオノーラ",
+    "kana": "ユレルココロ エレオノーラ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 2,
+    "cost": 1,
+    "power": 4500,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "死神"
+    ],
+    "text": "【永】 このカードは赤を得る。\n【永】 あなたのレベルが2以上かこのカードのマーカーがあるなら、あなたのターン中、他のあなたの〈同OS〉のキャラすべてに、パワーを＋Ｘ。Ｘはあなたのレベル×1000に等しい。\n【自】［手札のCXを1枚控え室に置く］ あなたのCXがトリガーした時、コストを払ってよい。そうしたら、あなたは自分の控え室のキャラを1枚選び、手札に戻す。",
+    "flavor": "一緒にするな。\n私の場合、恋などしても……失恋するだけだ",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_093.png",
+        "cardNo": "OS14/R14-093",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-093&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_093s.png",
+        "cardNo": "OS14/R14-093S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-093S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-094",
+    "baseNo": "OS14/R14-094",
+    "name": "死神の少女 ティナ",
+    "kana": "シニガミノショウジョ ティナ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 2,
+    "cost": 1,
+    "power": 5500,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "死神"
+    ],
+    "text": "【永】 他のあなたの後列の〈同OS〉のキャラ1枚につき、このカードのパワーを＋2500。\n【自】 このカードが手札から登場した時、他のあなたの〈同OS〉のキャラが4枚以上なら、あなたは自分の控え室の〈同OS〉のキャラを1枚選び、ストックにしてよい。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_094.png",
+        "cardNo": "OS14/R14-094",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-094&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_094s.png",
+        "cardNo": "OS14/R14-094S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-094S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-095",
+    "baseNo": "OS14/R14-095",
+    "name": "コタロー（真の姿）",
+    "kana": "コタロー（シンノスガタ）",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 2,
+    "cost": 1,
+    "power": 7500,
+    "soul": 1,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "動物"
+    ],
+    "text": "【自】［(1) 手札を1枚控え室に置く］ このカードが手札から登場した時か『チェンジ』で登場した時、コストを払ってよい。そうしたら、あなたは相手のレベル0以下のキャラを1枚選び、山札の上に置く。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_095.png",
+        "cardNo": "OS14/R14-095",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-095&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_095s.png",
+        "cardNo": "OS14/R14-095S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-095S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-096",
+    "baseNo": "OS14/R14-096",
+    "name": "友情と恋心の間 夕莉",
+    "kana": "ユウジョウトコイゴコロノアイダ ユウリ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "blue",
+    "level": 3,
+    "cost": 2,
+    "power": 10000,
+    "soul": 2,
+    "trigger": [
+      "soul"
+    ],
+    "traits": [
+      "ぱれっと",
+      "真面目"
+    ],
+    "text": "【自】 このカードが手札から登場した時、あなたは自分のクロックの上から1枚を、控え室に置いてよい。\n【自】【CXコンボ】［(2)］ このカードがアタックした時、CX置場に「ファーストキスは甘いオレンジジュースの味」があるなら、コストを払ってよい。そうしたら、あなたは自分の山札の上から3枚を、控え室に置き、相手にＸダメージを与える。Ｘはこの効果で控え室に置かれたカードの持つ色の合計に等しい。",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_096.png",
+        "cardNo": "OS14/R14-096",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-096&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_096s.png",
+        "cardNo": "OS14/R14-096S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-096S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-097",
+    "baseNo": "OS14/R14-097",
+    "name": "ましろ色シンフォニー",
+    "kana": "マシロイロシンフォニー",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "EV",
+    "color": "blue",
+    "level": 1,
+    "cost": 1,
+    "power": null,
+    "soul": 0,
+    "trigger": [],
+    "traits": [],
+    "text": "このカードは、あなたの〈同OS〉のキャラがいないなら、手札からプレイできない。\nこのカードは、色条件を満たさずに手札からプレイできる。\nあなたは自分の山札を上から7枚まで見て、〈同OS〉のキャラを1枚まで選んで相手に見せ、手札に加え、残りのカードを控え室に置く。\nこのカードを思い出にする。\n【永】 記憶 思い出置場にこのカードがあるなら、あなたのすべての領域の、カード名に「愛理」か「アンジェ」か「紗凪」か「みう」か「桜乃」を含むキャラすべてに、次の能力を与える。『【永】【リンク】 ましろ色』",
+    "flavor": "",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_097.png",
+        "cardNo": "OS14/R14-097",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-097&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_097s.png",
+        "cardNo": "OS14/R14-097S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-097S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-098",
+    "baseNo": "OS14/R14-098",
+    "name": "まだ色の決まってない二人",
+    "kana": "マダイロノキマッテナイフタリ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CX",
+    "color": "blue",
+    "level": null,
+    "cost": null,
+    "power": null,
+    "soul": 0,
+    "trigger": [
+      "soul",
+      "gate"
+    ],
+    "traits": [],
+    "text": "【永】【リンク】 ましろ色\n【永】 あなたのキャラすべてに、パワーを＋1000し、ソウルを＋1。\n（【ゲート】：このカードがトリガーした時、あなたの控え室のCXを1枚選び、手札に戻してよい）",
+    "flavor": "桜乃「こうすれば、あったかい」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_098.png",
+        "cardNo": "OS14/R14-098",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-098&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_098s.png",
+        "cardNo": "OS14/R14-098S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-098S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-099",
+    "baseNo": "OS14/R14-099",
+    "name": "さいごのわがまま",
+    "kana": "サイゴノワガママ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CX",
+    "color": "blue",
+    "level": null,
+    "cost": null,
+    "power": null,
+    "soul": 0,
+    "trigger": [
+      "soul",
+      "gate"
+    ],
+    "traits": [],
+    "text": "【永】 あなたのキャラすべてに、パワーを＋1000し、ソウルを＋1。\n（【ゲート】：このカードがトリガーした時、あなたの控え室のCXを1枚選び、手札に戻してよい）",
+    "flavor": "ティナ「あの、ユウマさん\nユウマさんにとって、恋って……いいもの、でしたか？」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_099.png",
+        "cardNo": "OS14/R14-099",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-099&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_099s.png",
+        "cardNo": "OS14/R14-099S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-099S&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_p03s.png",
+        "cardNo": "OS14/R14-P03S",
+        "rarity": "PR",
+        "expansion": "PR",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-P03S&expansion=PR"
+      }
+    ],
+    "expansions": [
+      "R14",
+      "PR"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-100",
+    "baseNo": "OS14/R14-100",
+    "name": "ファーストキスは甘いオレンジジュースの味",
+    "kana": "ファーストキスハアマイオレンジジュースノアジ",
+    "product": "ブースターパック ぱれっと",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CX",
+    "color": "blue",
+    "level": null,
+    "cost": null,
+    "power": null,
+    "soul": 0,
+    "trigger": [
+      "draw"
+    ],
+    "traits": [],
+    "text": "【永】 あなたのキャラすべてに、パワーを＋1000し、ソウルを＋1。\n（【ドロー】：このカードがトリガーした時、1枚引いてよい）",
+    "flavor": "夕莉「じゅ、ジュース。\nはんぶっ……半分こにしませんかっ……？」",
+    "releaseDate": "2026-12-18",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_100.png",
+        "cardNo": "OS14/R14-100",
+        "rarity": "C",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-100&expansion=R14"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_100s.png",
+        "cardNo": "OS14/R14-100S",
+        "rarity": "SR",
+        "expansion": "R14",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-100S&expansion=R14"
+      }
+    ],
+    "expansions": [
+      "R14"
+    ]
+  },
+  {
+    "cardNo": "OS14/R14-P04",
+    "baseNo": "OS14/R14-P04",
+    "name": "愛情たっぷりなお見舞い 紗凪",
+    "kana": "アイジョウタップリナオミマイ サナ",
+    "product": "PRカード",
+    "neoStandard": "ぱれっと",
+    "workNo": "OS14",
+    "type": "CH",
+    "color": "red",
+    "level": 0,
+    "cost": 0,
+    "power": 500,
+    "soul": 1,
+    "trigger": [],
+    "traits": [
+      "ぱれっと",
+      "ぬこ部"
+    ],
+    "text": "【永】 あなたのCX置場にトリガーアイコンが【カムバック】のCXがあるなら、すべての領域にあるこのカードはトリガーアイコンに【カムバック】を得る。\n【自】【CXコンボ】［手札の、「変わっていく日々を、ふたりで」か「初めての恋、初めての失恋」を1枚控え室に置く］ このカードが手札から登場した時、あなたの手札が6枚以下なら、コストを払ってよい。そうしたら、あなたは自分の控え室の、「変わっていく日々を、ふたりで」か「初めての恋、初めての失恋」を1枚選び、手札に戻す。",
+    "flavor": "……ふふ、かわいい寝顔…………",
+    "releaseDate": "2027-01-01",
+    "pictures": [
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_p04.png",
+        "cardNo": "OS14/R14-P04",
+        "rarity": "PR",
+        "expansion": "PR",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-P04&expansion=PR"
+      },
+      {
+        "url": "https://ws-rose.com/wordpress/wp-content/images/cardlist/os14/r14/os14_r14_p04s.png",
+        "cardNo": "OS14/R14-P04S",
+        "rarity": "PR",
+        "expansion": "PR",
+        "page": "https://ws-rose.com/cardlist/?cardno=OS14%2FR14-P04S&expansion=PR"
+      }
+    ],
+    "expansions": [
+      "PR"
+    ]
+  }
+]
