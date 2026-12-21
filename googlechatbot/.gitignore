@@ -1,0 +1,5 @@
+# 服務帳戶金鑰與收集到的空間名單，不要提交
+service-account*.json
+*-key.json
+spaces.json
+.env
